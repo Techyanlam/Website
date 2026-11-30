@@ -23604,7 +23604,7 @@
     "shipToAddress": "新界-沙田",
     "contactName": "Andrew Leung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28edcsMgk8b",
@@ -23613,7 +23613,7 @@
     "shipToAddress": "九龍-長沙灣",
     "contactName": "Clifton Ma",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28edywAQmh7",
@@ -23622,7 +23622,7 @@
     "shipToAddress": "九龍-九龍灣",
     "contactName": "Wong Tsz Ho Wendy",
     "status": "",
-    "transportQty": ""
+    "transportQty": "5"
   },
   {
     "recordId": "reczz28edyx8hdgS",
@@ -23649,7 +23649,7 @@
     "shipToAddress": "九龍-城大",
     "contactName": "Joonas Ryssy",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28fiOYYG3zc",
@@ -23676,7 +23676,7 @@
     "shipToAddress": "新界-大埔",
     "contactName": "Edmond Mok",
     "status": "",
-    "transportQty": ""
+    "transportQty": "5"
   },
   {
     "recordId": "reczz28fjfA6zNlc",
@@ -23703,7 +23703,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Winnie",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28fnfjDQpPi",
@@ -23712,7 +23712,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Rosana Poon",
     "status": "",
-    "transportQty": ""
+    "transportQty": "12"
   },
   {
     "recordId": "reczz28foLSIKuEr",
@@ -23730,7 +23730,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Tsz Ho",
     "status": "",
-    "transportQty": ""
+    "transportQty": "7"
   },
   {
     "recordId": "reczz28fozO3DzCf",
@@ -23744,9 +23744,9 @@
   {
     "recordId": "reczz28fpk0h9c9z",
     "docNumber": "HKLSI26120084",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Maryknoll Convent School (Secondary Section)",
+    "shipToAddress": "九龍-九龍塘",
+    "contactName": "Kenis Ngan",
     "status": "",
     "transportQty": ""
   },
@@ -23825,6 +23825,96 @@
   {
     "recordId": "reczz28fqCwxTVnb",
     "docNumber": "HKLSI26120092",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqKnBV2jc",
+    "docNumber": "HKLSI26120094",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqKo2LbyR",
+    "docNumber": "HKLDN26120170",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqKo2N3ns",
+    "docNumber": "HKLSI26120095",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqKo2Nux4",
+    "docNumber": "HKLDN26120171",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqKo2MTDc",
+    "docNumber": "HKLDN26120172",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqW5GYEMk",
+    "docNumber": "HKLSI26120099",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqW6bWLck",
+    "docNumber": "HKLSI26120100",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqW6bX5Qk",
+    "docNumber": "HKLSI26120101",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqW6ba4aR",
+    "docNumber": "HKLSI26120102",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqW6bWvYE",
+    "docNumber": "HKLSI26120103",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
