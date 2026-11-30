@@ -23731,5 +23731,104 @@
     "contactName": "Tsz Ho",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fozO3DzCf",
+    "docNumber": "HKLSI26120083",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Michael Sit",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fpk0h9c9z",
+    "docNumber": "HKLSI26120084",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fq9P3J5bn",
+    "docNumber": "HKLSI26120085",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fq9Puxqiq",
+    "docNumber": "HKLDN26120168",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fq9PuyBol",
+    "docNumber": "HKLSI26120086",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fq9PuwEa1",
+    "docNumber": "HKLSI26120087",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fq9PuzMKp",
+    "docNumber": "HKLSI26120089",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqAqj6GaD",
+    "docNumber": "HKLSI26120090",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqCc0AYBz",
+    "docNumber": "HKLSI26120091",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqCc08xJp",
+    "docNumber": "HKLDN26120169",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fqCwxTVnb",
+    "docNumber": "HKLSI26120092",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
