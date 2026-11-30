@@ -23650,5 +23650,14 @@
     "contactName": "Joonas Ryssy",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fiOYYG3zc",
+    "docNumber": "HKLSI26120073",
+    "customerName": "Centre for Immunology & Infection Limited",
+    "shipToAddress": "香港-港大",
+    "contactName": "Prof. Michael Chan",
+    "status": "",
+    "transportQty": ""
   }
 ]
