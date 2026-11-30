@@ -18498,7 +18498,7 @@
     "recordId": "reczz28VqdsrA9iP",
     "docNumber": "HKLSI26120007",
     "customerName": "ALS Technichem (HK) Pty Limited - Organic",
-    "shipToAddress": "新界-葵涌",
+    "shipToAddress": "Cancelled",
     "contactName": "Douglas Yu",
     "status": "",
     "transportQty": ""
@@ -22767,7 +22767,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Ashley Leung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28djDCMstl5",
@@ -23672,9 +23672,9 @@
   {
     "recordId": "reczz28fjfA71ohW",
     "docNumber": "HKLSI26120074",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Lee Kum Kee Co Ltd.",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Edmond Mok",
     "status": "",
     "transportQty": ""
   },
