@@ -23713,5 +23713,23 @@
     "contactName": "Rosana Poon",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28foLSIKuEr",
+    "docNumber": "HKLSI26120081",
+    "customerName": "AJA O-Power Limited",
+    "shipToAddress": "新界-上水",
+    "contactName": "Chelsea",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28foUHaNWWR",
+    "docNumber": "HKLSI26120082",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
