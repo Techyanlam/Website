@@ -23659,5 +23659,32 @@
     "contactName": "Prof. Michael Chan",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fjf8nIqCl",
+    "docNumber": "HKLDN26120158",
+    "customerName": "Labware (Macau) Company Limited",
+    "shipToAddress": "OS-Macau",
+    "contactName": "OS-Macau",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fjfA71ohW",
+    "docNumber": "HKLSI26120074",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28fjfA6zNlc",
+    "docNumber": "HKLSI26120075",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
