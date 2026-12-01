@@ -24014,6 +24014,15 @@
   {
     "recordId": "reczz28gCp9M276d",
     "docNumber": "HKLSI26120143",
+    "customerName": "The Hong Kong Polytechnic University - Department of Life Science (LS)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gCp9M1Siv",
+    "docNumber": "HKLSI26120149",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
@@ -24021,8 +24030,8 @@
     "transportQty": ""
   },
   {
-    "recordId": "reczz28gCp9M1Siv",
-    "docNumber": "HKLSI26120149",
+    "recordId": "reczz28gDLSvNoxI",
+    "docNumber": "HKLSI26120165",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
