@@ -23721,7 +23721,7 @@
     "shipToAddress": "新界-上水",
     "contactName": "Chelsea",
     "status": "",
-    "transportQty": ""
+    "transportQty": "6"
   },
   {
     "recordId": "reczz28foUHaNWWR",
@@ -24044,6 +24044,24 @@
     "customerName": "Eu Yan Sang (Hong Kong) Limited",
     "shipToAddress": "新界-元朗",
     "contactName": "Carmen Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gEFI84u29",
+    "docNumber": "HKLSI26120167",
+    "customerName": "ACT GENOMICS (HONG KONG) LTD",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Justin Siu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gEFLUrcZ3",
+    "docNumber": "HKLSI26120168",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
