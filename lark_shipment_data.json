@@ -23920,5 +23920,14 @@
     "contactName": "Jenny Wong",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28g7dz57DED",
+    "docNumber": "HKLSI26120104",
+    "customerName": "Center for Chinese Herbal Medicine Drug Development (CDD)",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Hilman Chan",
+    "status": "",
+    "transportQty": ""
   }
 ]
