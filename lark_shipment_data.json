@@ -23960,7 +23960,7 @@
   {
     "recordId": "reczz28g8E0LALYA",
     "docNumber": "HKLSI26120117",
-    "customerName": "",
+    "customerName": "Intertek Testing Services Hong Kong Limited - C&E Department",
     "shipToAddress": "九龍-長沙灣",
     "contactName": "Microlab HK Intertek",
     "status": "",
@@ -23969,7 +23969,7 @@
   {
     "recordId": "reczz28g8E0LDAVK",
     "docNumber": "HKLSI26120120",
-    "customerName": "",
+    "customerName": "Intertek Testing Services Hong Kong Limited - C&E Department",
     "shipToAddress": "九龍-長沙灣",
     "contactName": "Microlab HK Intertek",
     "status": "",
@@ -23999,6 +23999,33 @@
     "customerName": "HK Elements Limited",
     "shipToAddress": "新界-大圍",
     "contactName": "Wai Kit WK. Lee",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gCp8O0mM6",
+    "docNumber": "HKLSI26120141",
+    "customerName": "Fortune Pharmacal Co. Limited",
+    "shipToAddress": "新界-元朗",
+    "contactName": "Jos Ki",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gCp9M276d",
+    "docNumber": "HKLSI26120143",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gCp9M1Siv",
+    "docNumber": "HKLSI26120149",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
