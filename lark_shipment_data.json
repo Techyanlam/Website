@@ -24159,17 +24159,17 @@
     "recordId": "reczz28gEJwLrpVv",
     "docNumber": "HKLSI26120144",
     "customerName": "Yicura Holding (HK) Limited",
-    "shipToAddress": "",
-    "contactName": "",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Yeung Miu Nam Ruby",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28gEJwLtACN",
     "docNumber": "HKLSI26120145",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Mr Terry Fon",
     "status": "",
     "transportQty": ""
   },
@@ -24320,6 +24320,24 @@
   {
     "recordId": "reczz28gEJwLy4d1",
     "docNumber": "HKLSI26120164",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gF4NlS4qw",
+    "docNumber": "HKLSI26120169",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gF4OtM7bV",
+    "docNumber": "HKLSI26120170",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
