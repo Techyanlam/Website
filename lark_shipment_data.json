@@ -24536,17 +24536,17 @@
   {
     "recordId": "reczz28gbnufI99t",
     "docNumber": "HKLSI26120196",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Unicorn Laboratories",
+    "shipToAddress": "新界-沙田",
+    "contactName": "Jessica",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28gbnufHXZl",
     "docNumber": "HKLSI26120197",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "The Chinese University of Hong Kong - Faculty of Medicine",
+    "shipToAddress": "323, 3/F, Lo Kwee-Seong Integrated Biomedical Sciences Building, CUHK, Shatin, NT",
     "contactName": "",
     "status": "",
     "transportQty": ""
