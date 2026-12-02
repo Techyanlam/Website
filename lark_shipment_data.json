@@ -24402,8 +24402,17 @@
     "recordId": "reczz28gXEEbH9rI",
     "docNumber": "HKLSI26120184",
     "customerName": "Hanlun Information Limited",
-    "shipToAddress": "Rm 1609, Hing Wai Building, 7 Praya Road, Tin Wan, Aberdeen, HK.",
+    "shipToAddress": "香港-香港仔",
     "contactName": "Daniel Shiu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gXNMblTzS",
+    "docNumber": "HKLSI26120188",
+    "customerName": "AJA O-Power Limited",
+    "shipToAddress": "新界-上水",
+    "contactName": "Chelsea",
     "status": "",
     "transportQty": ""
   }
