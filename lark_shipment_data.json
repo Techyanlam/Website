@@ -24487,5 +24487,14 @@
     "contactName": "Mr Dennis Lo",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbIRfYuax",
+    "docNumber": "HKLSI26120221",
+    "customerName": "City University of Hong Kong - School of Energy and Environment",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Ho Tsz Chung",
+    "status": "",
+    "transportQty": ""
   }
 ]
