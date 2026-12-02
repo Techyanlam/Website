@@ -24369,7 +24369,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Abel or Maggie",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gWMwh10pV",
@@ -24527,9 +24527,9 @@
   {
     "recordId": "reczz28gbnufFuVq",
     "docNumber": "HKLSI26120195",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Europharm Laboratories Co. Limited",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Luka Ho",
     "status": "",
     "transportQty": ""
   },
