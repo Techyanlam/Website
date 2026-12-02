@@ -23991,7 +23991,7 @@
     "shipToAddress": "新界-荃灣",
     "contactName": "Tim Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28g8Sy1hbFt",
@@ -24000,7 +24000,7 @@
     "shipToAddress": "新界-大圍",
     "contactName": "Wai Kit WK. Lee",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28gCp8O0mM6",
@@ -24045,7 +24045,7 @@
     "shipToAddress": "新界-元朗",
     "contactName": "Carmen Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEFI84u29",
@@ -24351,7 +24351,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Dr Raven Kok / Michael Chow",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gUskHrDOb",
@@ -24494,6 +24494,285 @@
     "customerName": "City University of Hong Kong - School of Energy and Environment",
     "shipToAddress": "九龍-城大",
     "contactName": "Ho Tsz Chung",
+    "status": "",
+    "transportQty": "2"
+  },
+  {
+    "recordId": "reczz28gbnkCXDkv",
+    "docNumber": "HKLSI26120191",
+    "customerName": "Eurofins MTS Consumer Product Testing Hong Kong Limited",
+    "shipToAddress": "九龍-長沙灣",
+    "contactName": "Kenneth Lau",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbnlCK1lw",
+    "docNumber": "HKLSI26120192",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbntrukRn",
+    "docNumber": "HKLSI26120193",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbnufFuVq",
+    "docNumber": "HKLSI26120195",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbnufI99t",
+    "docNumber": "HKLSI26120196",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbnufHXZl",
+    "docNumber": "HKLSI26120197",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbnufFpEz",
+    "docNumber": "HKLSI26120198",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbnufHNfe",
+    "docNumber": "HKLSI26120199",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbnufEvMf",
+    "docNumber": "HKLSI26120201",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gbo5ByANS",
+    "docNumber": "HKLSI26120202",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboCVzDdi",
+    "docNumber": "HKLSI26120203",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJuO0V",
+    "docNumber": "HKLSI26120204",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJvrPZ",
+    "docNumber": "HKLSI26120205",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJuz5G",
+    "docNumber": "HKLSI26120206",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJvadG",
+    "docNumber": "HKLSI26120207",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJv1YB",
+    "docNumber": "HKLSI26120208",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJvhjF",
+    "docNumber": "HKLSI26120209",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJscl1",
+    "docNumber": "HKLSI26120210",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJuap5",
+    "docNumber": "HKLSI26120211",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJwVup",
+    "docNumber": "HKLSI26120212",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJv6s1",
+    "docNumber": "HKLSI26120213",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJsWbu",
+    "docNumber": "HKLSI26120214",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboDJu7mi",
+    "docNumber": "HKLSI26120215",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboIQ8ZNe",
+    "docNumber": "HKLSI26120217",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboJATK0t",
+    "docNumber": "HKLSI26120218",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboJASZXU",
+    "docNumber": "HKLSI26120219",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboJARltv",
+    "docNumber": "HKLSI26120220",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboJARn6L",
+    "docNumber": "HKLSI26120222",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboJAQhvT",
+    "docNumber": "HKLSI26120223",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboNEY8W0",
+    "docNumber": "HKLSI26120224",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gboNx3bbV",
+    "docNumber": "HKLSI26120225",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
