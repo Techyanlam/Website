@@ -24415,5 +24415,50 @@
     "contactName": "Chelsea",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gXRngzydr",
+    "docNumber": "HKLSI26120177",
+    "customerName": "Amoy Food Limited",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Q.A. Dept.",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gXRoZjhzw",
+    "docNumber": "HKLSI26120178",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gXRoZk4oI",
+    "docNumber": "HKLSI26120179",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gXRuhECGQ",
+    "docNumber": "HKLSI26120182",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gXRvVt84W",
+    "docNumber": "HKLSI26120183",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
