@@ -24343,5 +24343,23 @@
     "contactName": "William Leung",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gUsjIiJne",
+    "docNumber": "HKLSI26120172",
+    "customerName": "Centre for Virology, Vaccinology and Therapeutics Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Dr Raven Kok / Michael Chow",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gUskHrDOb",
+    "docNumber": "HKLSI26120173",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
