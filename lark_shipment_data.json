@@ -24680,9 +24680,9 @@
   {
     "recordId": "reczz28gboDJv6s1",
     "docNumber": "HKLSI26120213",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Paul Lee",
     "status": "",
     "transportQty": ""
   },
@@ -24770,6 +24770,24 @@
   {
     "recordId": "reczz28gboNx3bbV",
     "docNumber": "HKLSI26120225",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gdIDSHyfi",
+    "docNumber": "HKLSI26120227",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gdIEtTChC",
+    "docNumber": "HKLDN27060010",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
