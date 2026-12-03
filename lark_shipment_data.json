@@ -20562,7 +20562,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "OS-Macau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28Z44kIpXi8",
@@ -23469,7 +23469,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "OS-Macau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28eWnMTP4R5",
@@ -23478,7 +23478,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "OS-Macau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28eWnMTN8fQ",
@@ -24800,6 +24800,24 @@
     "customerName": "The Hong Kong Polytechnic University - Department of Health Technology & Informatics",
     "shipToAddress": "九龍-理大",
     "contactName": "Maple LI",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gu7T8SAlo",
+    "docNumber": "HKLSI26120231",
+    "customerName": "City University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "九龍-城大",
+    "contactName": "HE Shuhan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gu7TvSSQD",
+    "docNumber": "HKLSI26120232",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
