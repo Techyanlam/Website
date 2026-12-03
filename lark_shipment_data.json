@@ -18924,7 +18924,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "OS-Macau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28WKLpTnb0t",
@@ -18933,7 +18933,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "OS-Macau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28WKLpTl0Ri",
@@ -19095,7 +19095,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "魏怡然",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28XRws3cTdG",
@@ -19113,7 +19113,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "OS-Macau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28XRws3bCL8",
@@ -19194,7 +19194,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "魏怡然",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28XTyG2uP5q",
@@ -20553,7 +20553,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "OS-Macau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "7"
   },
   {
     "recordId": "reczz28Z44kIoXZ6",
@@ -23460,7 +23460,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "OS-Macau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28eWnMTPIfl",
@@ -23667,7 +23667,7 @@
     "shipToAddress": "OS-Macau",
     "contactName": "OS-Macau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28fjfA71ohW",
@@ -24791,6 +24791,15 @@
     "customerName": "Bio-Link HK Ltd",
     "shipToAddress": "九龍-觀塘",
     "contactName": "Brian",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gtYHUC6lD",
+    "docNumber": "HKLSI26120229",
+    "customerName": "The Hong Kong Polytechnic University - Department of Health Technology & Informatics",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Maple LI",
     "status": "",
     "transportQty": ""
   }
