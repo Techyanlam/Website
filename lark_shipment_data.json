@@ -24820,5 +24820,32 @@
     "contactName": "Tammy Ho",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gyNjhb8h9",
+    "docNumber": "HKLSI26120234",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港-港大",
+    "contactName": "Chun Kit Chan (CYMC203)",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gyNm6bFxF",
+    "docNumber": "HKLSI26120235",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28gyNm6dHCo",
+    "docNumber": "HKLSI26120236",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
