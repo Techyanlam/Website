@@ -23946,7 +23946,7 @@
     "shipToAddress": "九龍-長沙灣",
     "contactName": "Microlab HK Intertek",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28g8E0L9eiN",
@@ -24072,7 +24072,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Mr Eric Sze",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLsYxL",
@@ -24108,7 +24108,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Mr Eric Sze",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLuzCP",
@@ -24135,7 +24135,7 @@
     "shipToAddress": "新界-大埔",
     "contactName": "Edmond Mok",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLsNzc",
@@ -24162,7 +24162,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Yeung Miu Nam Ruby",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLtACN",
@@ -24189,7 +24189,7 @@
     "shipToAddress": "九龍-長沙灣",
     "contactName": "Jimmy Tang",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLuwaD",
@@ -24198,7 +24198,7 @@
     "shipToAddress": "新界-荃灣",
     "contactName": "Cyrus Lau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLvEmw",
@@ -24207,7 +24207,7 @@
     "shipToAddress": "新界-沙田",
     "contactName": "Mr. Shing Lung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLxysY",
@@ -24216,7 +24216,7 @@
     "shipToAddress": "新界-荃灣",
     "contactName": "Ms Joanne Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLvot8",
@@ -24225,7 +24225,7 @@
     "shipToAddress": "新界-沙田",
     "contactName": "Ms Melody Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLy9sG",
@@ -24234,7 +24234,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Ms Joanne Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLvSmy",
@@ -24243,7 +24243,7 @@
     "shipToAddress": "新界-沙田",
     "contactName": "Wai Kit WK. Lee",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLwwAJ",
@@ -24252,7 +24252,7 @@
     "shipToAddress": "新界-沙田",
     "contactName": "Wai Kit WK. Lee",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLwsCv",
@@ -24261,7 +24261,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Ms Joanne Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLxcFn",
@@ -24270,7 +24270,7 @@
     "shipToAddress": "新界-荃灣",
     "contactName": "Ms Joanne Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLylLK",
@@ -24279,7 +24279,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Koo Tsz Ching",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLxpDN",
@@ -24288,7 +24288,7 @@
     "shipToAddress": "新界-沙田",
     "contactName": "Wai Kit WK. Lee",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLyx9p",
@@ -24297,7 +24297,7 @@
     "shipToAddress": "新界-中大",
     "contactName": "Lisa",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gEJwLvmtS",
@@ -24486,7 +24486,7 @@
     "shipToAddress": "九龍-城大",
     "contactName": "Mr Dennis Lo",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28gbIRfYuax",
@@ -24971,6 +24971,42 @@
     "customerName": "N.T. Heung Yee Kuk Yuen Long District Secondary School",
     "shipToAddress": "新界-元朗",
     "contactName": "Rita Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28hKMc9g9AR",
+    "docNumber": "HKLSI26120256",
+    "customerName": "UL VS Hong Kong Limited - Chemical Department",
+    "shipToAddress": "新界-葵涌",
+    "contactName": "Ms Joanne Wong",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28hKMcwCgpn",
+    "docNumber": "HKLSI26120257 ",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28hKMcwBO8G",
+    "docNumber": "HKLSI26120258",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28hKMcwDdkE",
+    "docNumber": "HKLSI26120259",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
