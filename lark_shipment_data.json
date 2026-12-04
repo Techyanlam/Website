@@ -25090,5 +25090,23 @@
     "contactName": "Ken Chan",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28hOhf62hE0",
+    "docNumber": "HKLSI26120275",
+    "customerName": "Lok Sin Tong Leung Chik Wai Memorial School",
+    "shipToAddress": "新界-青衣",
+    "contactName": "Amanda Ngan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28hOhfwREKa",
+    "docNumber": "HKLSI26120276",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
