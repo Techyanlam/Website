@@ -25044,7 +25044,7 @@
     "shipToAddress": "新界-中大",
     "contactName": "Kelly Lau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28hNqCVWpbo",
@@ -25070,6 +25070,15 @@
     "customerName": "Advanced Biomedical Instrumentation Centre Limited",
     "shipToAddress": "新界-科學園",
     "contactName": "Joey Lee",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28hOR8DpvDy",
+    "docNumber": "HKLSI26120272",
+    "customerName": "City University of Hong Kong - School of Energy and Environment",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Andrew Cheng",
     "status": "",
     "transportQty": ""
   }
