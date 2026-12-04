@@ -25058,18 +25058,18 @@
   {
     "recordId": "reczz28hNqUAmzPZ",
     "docNumber": "HKLSI26120270",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Intertek Testing Services Hong Kong Limited - C&E Department ",
+    "shipToAddress": "九龍-荔枝角",
+    "contactName": "Tung Wai Hang",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28hNtg95CkI",
     "docNumber": "HKLSI26120271",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Advanced Biomedical Instrumentation Centre Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Joey Lee",
     "status": "",
     "transportQty": ""
   }
