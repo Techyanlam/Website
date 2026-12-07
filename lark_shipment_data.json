@@ -25702,5 +25702,14 @@
     "contactName": "Ricky Wong",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iaMjIBaM2",
+    "docNumber": "HKLSI26120353",
+    "customerName": "The University of Hong Kong - Department of Mechanical Engineering",
+    "shipToAddress": "香港-港大",
+    "contactName": "Kehao Zeng / Ringo Liu",
+    "status": "",
+    "transportQty": ""
   }
 ]
