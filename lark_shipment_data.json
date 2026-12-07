@@ -25742,17 +25742,17 @@
   {
     "recordId": "reczz28ibfgp1GkF",
     "docNumber": "HKLSI26120350",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University Of Hong Kong - Department of Electrical & Electronic Engineering",
+    "shipToAddress": "香港-港大",
+    "contactName": "Shan Chengwei",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28ibfgp3bQU",
     "docNumber": "HKLSI26120351",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
+    "shipToAddress": "Room U203 , Block U The Hong Kong Polytechnic University",
     "contactName": "",
     "status": "",
     "transportQty": ""
