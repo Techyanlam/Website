@@ -25571,9 +25571,9 @@
   {
     "recordId": "reczz28iYl2Zy2aW",
     "docNumber": "HKLSI26120329",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University of Hong Kong - School of Biomedical Sciences",
+    "shipToAddress": "香港-港大",
+    "contactName": "Amos Lok Hang Lo",
     "status": "",
     "transportQty": ""
   },
@@ -25661,6 +25661,33 @@
   {
     "recordId": "reczz28iYl3KcKU6",
     "docNumber": "HKLSI26120341",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iYsE12EXi",
+    "docNumber": "HKLDN26120434",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iYyVIyHbH",
+    "docNumber": "HKLSI26120343",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iYyoc1IEw",
+    "docNumber": "HKLSI26120344",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
