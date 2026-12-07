@@ -25454,51 +25454,87 @@
   {
     "recordId": "reczz28iWwzM2ayz",
     "docNumber": "HKLSI26120315",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Hong Kong Polytechnic University - Department of Life Science (LS)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28iWx0ctjwU",
     "docNumber": "HKLSI26120316",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Hong Kong Polytechnic University - School of Fashion and Textiles",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28iWx0cuN9F",
     "docNumber": "HKLSI26120317",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28iXGRUbluW",
     "docNumber": "HKLSI26120318",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Department of Health - Government Chinese Medicines Testing Institute",
+    "shipToAddress": "九龍-將軍澳",
+    "contactName": "NG Yuet-wa",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28iXGSLnFSU",
     "docNumber": "HKLSI26120319",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Baptist University - School of Chinese Medicine",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Liang Zhengming",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28iXGSLnXsV",
     "docNumber": "HKLDN26120411",
+    "customerName": "Hong Kong Baptist University - School of Chinese Medicine",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Dr Carol Chu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iXGSLoWNm",
+    "docNumber": "HKLDN26120412",
+    "customerName": "Hong Kong Baptist University - School of Chinese Medicine",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Dr Carol Chu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iYAUUa78s",
+    "docNumber": "HKLSI26120322",
+    "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iYAVH9dUc",
+    "docNumber": "HKLSI26120323",
+    "customerName": "The University of Hong Kong Department of Pharmacology & Pharmacy",
+    "shipToAddress": "Lab A, 8/F, Tower A, Hong Kong Children's Hospital,  1 Shing Cheong Road",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iYAVH9Dme",
+    "docNumber": "HKLSI26120324",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
@@ -25506,8 +25542,26 @@
     "transportQty": ""
   },
   {
-    "recordId": "reczz28iXGSLoWNm",
-    "docNumber": "HKLDN26120412",
+    "recordId": "reczz28iYAVHAZex",
+    "docNumber": "HKLSI26120325",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iYAVHCDvN",
+    "docNumber": "HKLSI26120326",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iYGRUj2Po",
+    "docNumber": "HKLSI26120327",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
