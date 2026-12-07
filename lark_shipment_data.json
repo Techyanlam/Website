@@ -25301,9 +25301,9 @@
   {
     "recordId": "reczz28iWVYBCwFh",
     "docNumber": "HKLSI26120297",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "API Lab Testing Limited",
+    "shipToAddress": "新界-荃灣",
+    "contactName": "Cyrus Lau",
     "status": "",
     "transportQty": ""
   },
@@ -25346,6 +25346,78 @@
   {
     "recordId": "reczz28iWVYBEyGl",
     "docNumber": "HKLSI26120302",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWfWsWBT3",
+    "docNumber": "HKLSI26120303",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWfXea9si",
+    "docNumber": "HKLSI26120304",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWfXeZaku",
+    "docNumber": "HKLSI26120305",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWfXeY2v2",
+    "docNumber": "HKLSI26120306",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWfXeXyGa",
+    "docNumber": "HKLSI26120307",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWfXeZy4h",
+    "docNumber": "HKLSI26120308",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWfXeaR2M",
+    "docNumber": "HKLSI26120310",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWfXeZZEy",
+    "docNumber": "HKLSI26120309",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
