@@ -25180,5 +25180,86 @@
     "contactName": "Ms Tracy Lai Chui-ying",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iTiTah44n",
+    "docNumber": "HKLDN26120374",
+    "customerName": "Hong Kong Light-Emitting Molecular Materials Limited",
+    "shipToAddress": "香港-港大",
+    "contactName": "Lihui Zhu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iTiUh7oga",
+    "docNumber": "HKLDN26120375",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iTiUh7ujT",
+    "docNumber": "HKLDN26120376",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iTiUh8O2n",
+    "docNumber": "HKLDN26120377",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iTiUh5uUy",
+    "docNumber": "HKLDN26120378",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iTiUh933g",
+    "docNumber": "HKLDN26120359",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iTiUh6sA3",
+    "docNumber": "HKLDN26120354",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iTiUh5wAP",
+    "docNumber": "HKLDN26120358",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iTiUh7PPB",
+    "docNumber": "HKLDN26120361",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
