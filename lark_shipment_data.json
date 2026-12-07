@@ -22785,7 +22785,7 @@
     "shipToAddress": "香港-黃竹坑",
     "contactName": "Jane Chuk",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28dkhs71had",
@@ -23577,7 +23577,7 @@
     "shipToAddress": "新界-沙田",
     "contactName": "Teresa Tsang",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28ecsI1A0Dx",
@@ -25017,7 +25017,7 @@
     "shipToAddress": "香港-薄扶林",
     "contactName": "Pinga Fung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28hKqvpDvS4",
@@ -25026,7 +25026,7 @@
     "shipToAddress": "香港-薄扶林",
     "contactName": "Pinga Fung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28hNJuEgSxb",
@@ -25268,6 +25268,24 @@
     "customerName": "The Hong Kong University of Science and Technology - Department of CLS",
     "shipToAddress": "九龍-科大",
     "contactName": "Simon Yip Ka Ming",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iVxeUd1By",
+    "docNumber": "HKLSI26120291",
+    "customerName": "Intertek Testing Services Hong Kong Limited - C&E Department",
+    "shipToAddress": "九龍-荔枝角",
+    "contactName": "Cynthia Lee",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iVxf8uSSx",
+    "docNumber": "",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
