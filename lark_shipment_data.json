@@ -25193,17 +25193,17 @@
   {
     "recordId": "reczz28iTiUh7oga",
     "docNumber": "HKLDN26120375",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Laboratory for Synthetic Chemistry and Chemical Biology Limited ",
+    "shipToAddress": "香港-港大",
+    "contactName": "Zhu Lihui",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28iTiUh7ujT",
     "docNumber": "HKLDN26120376",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "Hong Kong Quantum AI Lab Limited",
+    "shipToAddress": "LG103, Chong Yuet Ming Chemistry Building, the University of Hong Kong.",
     "contactName": "",
     "status": "",
     "transportQty": ""
