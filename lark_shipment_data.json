@@ -25382,9 +25382,9 @@
   {
     "recordId": "reczz28iWfXeY2v2",
     "docNumber": "HKLSI26120306",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Baptist University - Department of Chemistry",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Mr. Jim, Eric W H",
     "status": "",
     "transportQty": ""
   },
@@ -25472,6 +25472,42 @@
   {
     "recordId": "reczz28iWx0cuN9F",
     "docNumber": "HKLSI26120317",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iXGRUbluW",
+    "docNumber": "HKLSI26120318",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iXGSLnFSU",
+    "docNumber": "HKLSI26120319",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iXGSLnXsV",
+    "docNumber": "HKLDN26120411",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iXGSLoWNm",
+    "docNumber": "HKLDN26120412",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
