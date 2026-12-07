@@ -25328,9 +25328,9 @@
   {
     "recordId": "reczz28iWVYBCZ9X",
     "docNumber": "HKLSI26120300",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Hong Kong Polytechnic University - University Research Facility in Life Sciences (ULS)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
     "status": "",
     "transportQty": ""
   },
@@ -25418,6 +25418,60 @@
   {
     "recordId": "reczz28iWfXeZZEy",
     "docNumber": "HKLSI26120309",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWin3H69m",
+    "docNumber": "HKLSI26120312",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWinqNiSg",
+    "docNumber": "HKLSI26120313",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWj2OnaWP",
+    "docNumber": "HKLSI26120314",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWwzM2ayz",
+    "docNumber": "HKLSI26120315",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWx0ctjwU",
+    "docNumber": "HKLSI26120316",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28iWx0cuN9F",
+    "docNumber": "HKLSI26120317",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
