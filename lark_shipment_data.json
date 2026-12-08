@@ -26147,9 +26147,9 @@
   {
     "recordId": "reczz28iyaWOHLY9",
     "docNumber": "HKLSI26120401",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Hong Kong University of Science and Technology - Department of Chemistry",
+    "shipToAddress": "九龍-科大",
+    "contactName": "KWOK, Lui Gary",
     "status": "",
     "transportQty": ""
   },
@@ -26309,6 +26309,15 @@
   {
     "recordId": "reczz28izGTmAI5x",
     "docNumber": "HKLSI26120422",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28izLA6lcpf",
+    "docNumber": "HKLSI26120417",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
