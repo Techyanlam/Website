@@ -26052,6 +26052,24 @@
     "shipToAddress": "九龍-九龍灣",
     "contactName": "William Chan",
     "status": "",
+    "transportQty": "1"
+  },
+  {
+    "recordId": "reczz28ixysdXrlf",
+    "docNumber": "HKLSI26120392",
+    "customerName": "",
+    "shipToAddress": "九龍-理大",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28ixytWDJXu",
+    "docNumber": "HKLSI26120400",
+    "customerName": "City University of Hong Kong - State Key Laboratory of Marine Environmental Health (SKLMEH)",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Cheng Long Hei",
+    "status": "",
     "transportQty": ""
   }
 ]
