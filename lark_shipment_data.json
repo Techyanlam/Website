@@ -26102,9 +26102,9 @@
   {
     "recordId": "reczz28iyaLIDbJY",
     "docNumber": "HKLSI26120395",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University Of Hong Kong - Department of Electrical & Electronic Engineering",
+    "shipToAddress": "香港-港大",
+    "contactName": "Jiayun SUN",
     "status": "",
     "transportQty": ""
   },
@@ -26273,6 +26273,42 @@
   {
     "recordId": "reczz28iyayNXhcZ",
     "docNumber": "HKLSI26120416",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28izGSxBhdD",
+    "docNumber": "HKLSI26120418",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28izGTm9q5Q",
+    "docNumber": "HKLSI26120419",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28izGTm7tXq",
+    "docNumber": "HKLDN26120503",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28izGTmAI5x",
+    "docNumber": "HKLSI26120422",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
