@@ -22794,7 +22794,7 @@
     "shipToAddress": "新界-沙田",
     "contactName": "Dr. Wu",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28dkht9i2iu",
@@ -26033,6 +26033,15 @@
     "customerName": "The University of Hong Kong - School of Chinese Medicine",
     "shipToAddress": "香港-港大",
     "contactName": "Jing Xie",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28itexVhqGt",
+    "docNumber": "HKLSI26120385",
+    "customerName": "Japan Recreation and Miscellaneous Goods Safety Laboratory",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Sylvia Ng",
     "status": "",
     "transportQty": ""
   }
