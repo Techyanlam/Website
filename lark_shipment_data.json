@@ -26156,9 +26156,9 @@
   {
     "recordId": "reczz28iyaavXdg3",
     "docNumber": "HKLSI26120402",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Metropolitan University",
+    "shipToAddress": "九龍-何文田",
+    "contactName": "Alfred Lee",
     "status": "",
     "transportQty": ""
   },
@@ -26318,6 +26318,15 @@
   {
     "recordId": "reczz28izLA6lcpf",
     "docNumber": "HKLSI26120417",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28izLjjO7mW",
+    "docNumber": "HKLSI26120421",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
