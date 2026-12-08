@@ -25972,5 +25972,68 @@
     "contactName": "Mr. Mak",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28isj7rtrht",
+    "docNumber": "HKLSI26120378",
+    "customerName": "Hong Kong Light-Emitting Molecular Materials Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Bobby",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28isj8dO2Yg",
+    "docNumber": "HKLSI26120380",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28isj8dNGEO",
+    "docNumber": "HKLSI26120379",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28isj8dKMgK",
+    "docNumber": "HKLSI26120381",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28isj8dOBe8",
+    "docNumber": "HKLSI26120382",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28isj8dLLm9",
+    "docNumber": "HKLDN26120466",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28isj8dKx7z",
+    "docNumber": "HKLSI26120384",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
