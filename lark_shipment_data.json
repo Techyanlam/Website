@@ -26350,5 +26350,14 @@
     "contactName": "Lois Li",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jGF6FTakJ",
+    "docNumber": "HKLSI26120432",
+    "customerName": "The University of Hong Kong - School of Public Health",
+    "shipToAddress": "香港-港大",
+    "contactName": "Sam Tang",
+    "status": "",
+    "transportQty": ""
   }
 ]
