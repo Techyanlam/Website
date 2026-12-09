@@ -26427,17 +26427,17 @@
     "recordId": "reczz28jI053LHcp",
     "docNumber": "HKLSI26120427",
     "customerName": "QIMA Testing (HK) Limited",
-    "shipToAddress": "九龍觀塘敬業街61-63號 利維大廈3樓",
-    "contactName": "",
+    "shipToAddress": "九龍-觀塘",
+    "contactName": "Kevin Chan",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28jI053Mnkt",
     "docNumber": "HKLSI26120428",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Chinese University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "科學館南座G55室化學系",
+    "contactName": "Mr. KY Kwong",
     "status": "",
     "transportQty": ""
   },
