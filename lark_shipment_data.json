@@ -26566,5 +26566,32 @@
     "contactName": "Ms. Louisa Sit",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jIjyuufOe",
+    "docNumber": "HKLSI26120455",
+    "customerName": "The Hong Kong Polytechnic University - Department of Life Science (LS)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jIjzpEDsT",
+    "docNumber": "HKLSI26120456",
+    "customerName": "Success Prosper Limited ",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jIjzpDyga",
+    "docNumber": "HKLSI26120458",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
