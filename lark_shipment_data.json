@@ -26381,15 +26381,33 @@
   {
     "recordId": "reczz28jHu2eaa4k",
     "docNumber": "HKLDN26120539",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Productivity Council - Green Living and Innovation Division (GID)",
+    "shipToAddress": "九龍-九龍塘",
+    "contactName": "Jimmy Wong",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28jHu2eavwf",
     "docNumber": "HKLSI26120450",
+    "customerName": "Hong Kong Baptist University - Department of Chemistry",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Mr. Mak",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jHu2eYHvj",
+    "docNumber": "HKLSI26120451",
+    "customerName": "AJA O-Power Limited",
+    "shipToAddress": "新界-上水",
+    "contactName": "Chelsea",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI041lOPG",
+    "docNumber": "HKLSI26120425",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
@@ -26397,8 +26415,152 @@
     "transportQty": ""
   },
   {
-    "recordId": "reczz28jHu2eYHvj",
-    "docNumber": "HKLSI26120451",
+    "recordId": "reczz28jI053NaNG",
+    "docNumber": "HKLSI26120426",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI053LHcp",
+    "docNumber": "HKLSI26120427",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI053Mnkt",
+    "docNumber": "HKLSI26120428",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0A8rKfZ",
+    "docNumber": "HKLSI26120431",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0AtjU3K",
+    "docNumber": "HKLSI26120433",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0AtfyB4",
+    "docNumber": "HKLSI26120434",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0EaoAk4",
+    "docNumber": "HKLSI26120435",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0F7ZgtA",
+    "docNumber": "HKLSI26120436",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0KkMfpX",
+    "docNumber": "HKLSI26120437",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0LVvNwV",
+    "docNumber": "HKLSI26120438",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0LVuyK5",
+    "docNumber": "HKLSI26120439",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0LVuXd0",
+    "docNumber": "HKLSI26120440",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0LVtUIg",
+    "docNumber": "HKLSI26120443",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0LVvqeR",
+    "docNumber": "HKLSI26120444",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0LVuKjt",
+    "docNumber": "HKLSI26120445",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0Pt6DeG",
+    "docNumber": "HKLSI26120446",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jI0Qbwbju",
+    "docNumber": "HKLSI26120448",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
