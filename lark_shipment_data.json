@@ -26858,16 +26858,25 @@
   {
     "recordId": "reczz28jLqVJ6J4c",
     "docNumber": "HKLSI26120485",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港-港大",
+    "contactName": "Sarah Chow",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28jLqVJ4WbH",
     "docNumber": "HKLSI26120487",
-    "customerName": "",
+    "customerName": "Hong Kong Baptist University - Department of Chemistry",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Qi MIAO",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jLtWn6HNo",
+    "docNumber": "HKLSI26120488",
+    "customerName": "Department of Health - Government Chinese Medicines Testing Institute",
     "shipToAddress": "",
     "contactName": "",
     "status": "",
