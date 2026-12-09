@@ -26724,17 +26724,17 @@
     "recordId": "reczz28jLXY55inD",
     "docNumber": "HKLSI26120468",
     "customerName": "The Hong Kong Polytechnic University - Department of Health Technology & Informatics",
-    "shipToAddress": "",
-    "contactName": "",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Cherry Yim",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28jLXcDaTJs",
     "docNumber": "HKLSI26120469",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "City University of Hong Kong - Department of Materials Science and Engineering ",
+    "shipToAddress": "九龍-城大",
+    "contactName": "JIN, DI",
     "status": "",
     "transportQty": ""
   },
