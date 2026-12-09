@@ -26741,17 +26741,17 @@
   {
     "recordId": "reczz28jLXhkrkxF",
     "docNumber": "HKLSI26120470",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "API Lab Testing Limited",
+    "shipToAddress": "新界-荃灣",
+    "contactName": "Cyrus Lau",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28jLXhkrre3",
     "docNumber": "HKLSI26120471",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "Lingnan University-Division of Science",
+    "shipToAddress": "112/1 Lau Chung Him Building (LCH), 8 Castle Peak Road \nTuen Mun, New Territories HK",
     "contactName": "",
     "status": "",
     "transportQty": ""
