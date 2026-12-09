@@ -26697,7 +26697,7 @@
     "recordId": "reczz28jLXY55ACG",
     "docNumber": "HKLSI26120464",
     "customerName": "Cryolife Cell Therapy Technologies Centre Limited",
-    "shipToAddress": "Unit 505, No.18 Chun Cheong Street, Advanced Manufacturing Centre, Tseung Kwan O, N.T.\nHong Kong",
+    "shipToAddress": "九龍-將軍澳",
     "contactName": "Karman Lee",
     "status": "",
     "transportQty": ""
@@ -26705,9 +26705,9 @@
   {
     "recordId": "reczz28jLXY56wMi",
     "docNumber": "HKLSI26120465",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Tung Wah College",
+    "shipToAddress": "九龍-何文田",
+    "contactName": "Kahei Chan ",
     "status": "",
     "transportQty": ""
   },
