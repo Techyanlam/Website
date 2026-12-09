@@ -26313,7 +26313,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Zhenghua Li (PI: prof. Wan Chao)",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28izLA6lcpf",
@@ -26340,7 +26340,7 @@
     "shipToAddress": "新界-元朗",
     "contactName": "Sandra Chu",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28j0XCv4qrj",
@@ -26367,7 +26367,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Joanne Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28jHu1rVGNp",
@@ -26601,7 +26601,7 @@
     "shipToAddress": "新界-荃灣",
     "contactName": "Tim Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28jIpUI7V9E",
@@ -26942,6 +26942,15 @@
     "customerName": "The University of Hong Kong - Department of Chemistry",
     "shipToAddress": "香港-港大",
     "contactName": "Prof. Pauline Chiu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jOF3vTAiX",
+    "docNumber": "HKLSI26120497",
+    "customerName": "Hong Kong Metropolitan University",
+    "shipToAddress": "九龍-何文田",
+    "contactName": "Gary Li",
     "status": "",
     "transportQty": ""
   }
