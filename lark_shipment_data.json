@@ -26436,7 +26436,7 @@
     "recordId": "reczz28jI053Mnkt",
     "docNumber": "HKLSI26120428",
     "customerName": "The Chinese University of Hong Kong - Department of Chemistry",
-    "shipToAddress": "科學館南座G55室化學系",
+    "shipToAddress": "新界-中大",
     "contactName": "Mr. KY Kwong",
     "status": "",
     "transportQty": ""
@@ -26444,9 +26444,9 @@
   {
     "recordId": "reczz28jI0A8rKfZ",
     "docNumber": "HKLSI26120431",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Hong Kong Polytechnic University – Department of Food Science and Nutrition(FSN)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
     "status": "",
     "transportQty": ""
   },
