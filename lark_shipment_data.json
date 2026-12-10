@@ -27166,7 +27166,7 @@
     "docNumber": "HKLSI26120496",
     "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
     "shipToAddress": "九龍-理大",
-    "contactName": "Kimmy Chak",
+    "contactName": "Pete Leung",
     "status": "",
     "transportQty": ""
   },
@@ -27176,6 +27176,15 @@
     "customerName": "Waters China Limited",
     "shipToAddress": "九龍-九龍灣",
     "contactName": "Hung Chi Ho",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jhnJN1JVt",
+    "docNumber": "HKLSI26120522",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
