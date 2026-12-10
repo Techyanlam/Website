@@ -26953,5 +26953,14 @@
     "contactName": "Gary Li",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jemi16t9O",
+    "docNumber": "HKLSI26120500",
+    "customerName": "Wai Fat Pharmaceutical Laboratory LTD.",
+    "shipToAddress": "九龍-觀塘",
+    "contactName": "Ronald Wong",
+    "status": "",
+    "transportQty": ""
   }
 ]
