@@ -27085,7 +27085,7 @@
     "docNumber": "HKLSI26120519",
     "customerName": "Bureau Veritas Hong Kong Limited - KB - Chemical",
     "shipToAddress": "九龍-九龍灣",
-    "contactName": "ANNY YAU / ZOEY LAM",
+    "contactName": "Zoey Lam",
     "status": "",
     "transportQty": ""
   },
@@ -27094,7 +27094,7 @@
     "docNumber": "HKLSI26120520",
     "customerName": "Hong Kong Standards and Testing Centre - TCD",
     "shipToAddress": "新界-大埔",
-    "contactName": "Ricky Wong ",
+    "contactName": "Ricky Wong",
     "status": "",
     "transportQty": ""
   },
@@ -27131,6 +27131,15 @@
     "customerName": "Intertek Testing Services Hong Kong Limited - C&E Department ",
     "shipToAddress": "九龍-荔枝角",
     "contactName": "Tommy Sze/ Chris Wong",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jgwBjbjQz",
+    "docNumber": "Intertek Testing Services Hong Kong Ltd.",
+    "customerName": "Intertek Testing Services Hong Kong Ltd.",
+    "shipToAddress": "九龍-荔枝角",
+    "contactName": "Edward Shek",
     "status": "",
     "transportQty": ""
   }
