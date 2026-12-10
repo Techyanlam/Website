@@ -27245,18 +27245,18 @@
   {
     "recordId": "reczz28jleAfjW0R",
     "docNumber": "HKLSI26120534",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Ricky Wong",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28jleJ55GS7",
     "docNumber": "HKLSI26120535",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Ricky Wong",
     "status": "",
     "transportQty": ""
   },
@@ -27267,7 +27267,7 @@
     "shipToAddress": "九龍-浸大",
     "contactName": "Mr. Mak",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28jli0mczst",
@@ -27275,6 +27275,24 @@
     "customerName": "API Lab Testing Limited",
     "shipToAddress": "新界-荃灣",
     "contactName": "Cyrus Lau",
+    "status": "",
+    "transportQty": "2"
+  },
+  {
+    "recordId": "reczz28jmnHxqKND",
+    "docNumber": "HKLSI26120540",
+    "customerName": "The Hong Kong Polytechnic University - Department of ABCT",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jmnJJEP6Z",
+    "docNumber": "HKLSI26120541",
+    "customerName": "Drainage Services Department",
+    "shipToAddress": "九龍-深水埗",
+    "contactName": "KAM FAI LAI",
     "status": "",
     "transportQty": ""
   }
