@@ -27177,7 +27177,7 @@
     "shipToAddress": "九龍-九龍灣",
     "contactName": "Hung Chi Ho",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28jhnJN1JVt",
@@ -27185,6 +27185,42 @@
     "customerName": "The Hong Kong Polytechnic University - Department of Health Technology & Informatics",
     "shipToAddress": "九龍-理大",
     "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": "1"
+  },
+  {
+    "recordId": "reczz28jkYb46ZnR",
+    "docNumber": "HKLSI26111053, HKLSI26120528",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jkYbvTDeM",
+    "docNumber": "HKLSI26120529",
+    "customerName": "City University of Hong Kong - Finance Office (Procurement)",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Mr. FLORES Angelo D.",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jkYbvTbEa",
+    "docNumber": "HKLSI26120530",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28jkYbvTFUe",
+    "docNumber": "HKLSI26120532",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
