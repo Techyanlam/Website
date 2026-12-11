@@ -27295,5 +27295,41 @@
     "contactName": "KAM FAI LAI",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28k4LIcb51v",
+    "docNumber": "HKLSI26120542",
+    "customerName": "The Hong Kong Polytechnic University - School of Fashion and Textiles",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": "3"
+  },
+  {
+    "recordId": "reczz28k4LKCTf0d",
+    "docNumber": "HKLSI26120546",
+    "customerName": "TUV SUD Hong Kong Limited",
+    "shipToAddress": "新界-元朗",
+    "contactName": "Sandra Chu",
+    "status": "",
+    "transportQty": "2"
+  },
+  {
+    "recordId": "reczz28k4LKCUXtj",
+    "docNumber": "HKLSI26120547",
+    "customerName": "TUV SUD Hong Kong Limited",
+    "shipToAddress": "新界-元朗",
+    "contactName": "Sandra Chu",
+    "status": "",
+    "transportQty": "2"
+  },
+  {
+    "recordId": "reczz28k4eEaVlDd",
+    "docNumber": "HKLSI26120548",
+    "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Ricky Wong",
+    "status": "",
+    "transportQty": ""
   }
 ]
