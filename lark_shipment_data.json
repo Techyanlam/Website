@@ -25656,7 +25656,7 @@
     "shipToAddress": "新界-中大",
     "contactName": "Mr. Louis Chan",
     "status": "",
-    "transportQty": "2"
+    "transportQty": "6"
   },
   {
     "recordId": "reczz28iYl3KcKU6",
@@ -25683,7 +25683,7 @@
     "shipToAddress": "新界-中大",
     "contactName": "Mr. Louis Chan",
     "status": "",
-    "transportQty": "10"
+    "transportQty": "6"
   },
   {
     "recordId": "reczz28iYyoc1IEw",
@@ -26673,7 +26673,7 @@
     "shipToAddress": "香港-港大",
     "contactName": "Ms. Lau Lai Yip, Kelly",
     "status": "",
-    "transportQty": "3"
+    "transportQty": "6"
   },
   {
     "recordId": "reczz28jLXY55wTy",
@@ -27365,6 +27365,87 @@
     "customerName": "The Independent Schools Foundation Academy Limited",
     "shipToAddress": "香港-薄扶林",
     "contactName": "Grace Lai",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28kANcHTy05",
+    "docNumber": "HKLSI26120556",
+    "customerName": "The University of Hong Kong - Department of Microbiology",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Max Mak / Dr. Raven Kok",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28kANgtFCpu",
+    "docNumber": "HKLDN26120363",
+    "customerName": "Hong Kong Metropolitan University",
+    "shipToAddress": "九龍-何文田",
+    "contactName": "Gary Li",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28kANgtHbwN",
+    "docNumber": "HKLDN26120645",
+    "customerName": "Hong Kong Metropolitan University",
+    "shipToAddress": "九龍-何文田",
+    "contactName": "Gary Li",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28kANgtIYDo",
+    "docNumber": "HKLDN26120364",
+    "customerName": "Hong Kong Metropolitan University",
+    "shipToAddress": "九龍-何文田",
+    "contactName": "Gary Li",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28kANgtIQ9V",
+    "docNumber": "HKLSI26120560",
+    "customerName": "Hong Kong Productivity Council - Green Living and Innovation Division (GID)",
+    "shipToAddress": "九龍-九龍塘",
+    "contactName": "Jimmy Wong",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28kANgtIoCy",
+    "docNumber": "HKLSI26120565",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Stanley Chow",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28kANgtIvs9",
+    "docNumber": "HKLSI26120566",
+    "customerName": "City University of Hong Kong - State Key Laboratory of Marine Environmental Health (SKLMEH)",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Mr. Aaron NG",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28kANgtEzTk",
+    "docNumber": "HKLSI26120568",
+    "customerName": "The Hong Kong Polytechnic University - Department of Health Technology & Informatics",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Maple LI",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28kANgtFC2I",
+    "docNumber": "HKLSI26120569",
+    "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Ricky Wong",
     "status": "",
     "transportQty": ""
   }
