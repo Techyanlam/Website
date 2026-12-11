@@ -27331,5 +27331,23 @@
     "contactName": "Ricky Wong",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28k69l5cFDo",
+    "docNumber": "HKLSI26120549",
+    "customerName": "The Hong Kong Polytechnic University - Department of Health Technology & Informatics",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Dr. Annie Wing Tung LEE / Ms. Cherry Yim",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28k69m6AfvM",
+    "docNumber": "HKLSI26120551",
+    "customerName": "City University of Hong Kong - State Key Laboratory of Marine Environmental Health (SKLMEH)",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Mr. Aaron NG",
+    "status": "",
+    "transportQty": ""
   }
 ]
