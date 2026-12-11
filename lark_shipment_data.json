@@ -27349,5 +27349,23 @@
     "contactName": "Mr. Aaron NG",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28k8dr12cby",
+    "docNumber": "HKLSI26120554",
+    "customerName": "The Chinese University of Hong Kong - School of Biomedical Sciences",
+    "shipToAddress": "新界-中大",
+    "contactName": "Mr Gavin Siu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28k8ds6cwor",
+    "docNumber": "HKLSI26120555",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
