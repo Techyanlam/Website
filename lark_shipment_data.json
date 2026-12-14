@@ -27533,7 +27533,7 @@
   {
     "recordId": "reczz28lL0vZaWNj",
     "docNumber": "HKLDN26120701",
-    "customerName": "Labware (Macau) Company Limited",
+    "customerName": "Labware Company Limited",
     "shipToAddress": "新界-葵涌",
     "contactName": "OS-Macau",
     "status": "",
@@ -27542,7 +27542,7 @@
   {
     "recordId": "reczz28lL0vZaO9s",
     "docNumber": "HKLDN26120455",
-    "customerName": "Labware (Macau) Company Limited",
+    "customerName": "Labware Company Limited",
     "shipToAddress": "新界-葵涌",
     "contactName": "OS-Macau",
     "status": "",
@@ -27551,7 +27551,7 @@
   {
     "recordId": "reczz28lL0vZaJx4",
     "docNumber": "HKLDN26120456",
-    "customerName": "Labware (Macau) Company Limited",
+    "customerName": "Labware Company Limited",
     "shipToAddress": "新界-葵涌",
     "contactName": "OS-Macau",
     "status": "",
@@ -27560,7 +27560,7 @@
   {
     "recordId": "reczz28lL0vZbKoG",
     "docNumber": "HKLDN26120636",
-    "customerName": "Labware (Macau) Company Limited",
+    "customerName": "Labware Company Limited",
     "shipToAddress": "新界-葵涌",
     "contactName": "OS-Macau",
     "status": "",
@@ -27569,7 +27569,7 @@
   {
     "recordId": "reczz28lL0vZc55l",
     "docNumber": "HKLDN26120644",
-    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "customerName": "Labware Company Limited",
     "shipToAddress": "新界-葵涌",
     "contactName": "OS-深圳",
     "status": "",
@@ -27578,7 +27578,7 @@
   {
     "recordId": "reczz28lL0vZYigh",
     "docNumber": "HKLDN26120634",
-    "customerName": "Labware (Macau) Company Limited",
+    "customerName": "Labware Company Limited",
     "shipToAddress": "新界-葵涌",
     "contactName": "OS-Macau",
     "status": "",
@@ -27614,9 +27614,9 @@
   {
     "recordId": "reczz28lL0vZavOH",
     "docNumber": "HKLDN26120515",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Labware (Macau) Company Limited",
+    "shipToAddress": "OS-Macau",
+    "contactName": "OS-Macau",
     "status": "",
     "transportQty": ""
   },
@@ -27650,6 +27650,15 @@
   {
     "recordId": "reczz28lL0vZZioP",
     "docNumber": "HKLSI26120597",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lM38NCIYk",
+    "docNumber": "HKLSI26120600",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
