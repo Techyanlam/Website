@@ -27466,5 +27466,50 @@
     "contactName": "Kirk Ngo",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lFcQoHxHG",
+    "docNumber": "HKLDN26120693",
+    "customerName": "Center for Chinese Herbal Medicine Drug Development (CDD)",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Hilman Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lFcSmwtwf",
+    "docNumber": "HKLSI26120585",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lFcSmvuuR",
+    "docNumber": "HKLSI26120586",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lFcSmwmV9",
+    "docNumber": "HKLSI26120588",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lFcSmxXWi",
+    "docNumber": "HKLSI26120589",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
