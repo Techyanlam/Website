@@ -27549,15 +27549,6 @@
     "transportQty": ""
   },
   {
-    "recordId": "reczz28lL0vZc55l",
-    "docNumber": "HKLDN26120644",
-    "customerName": "Labware Company Limited",
-    "shipToAddress": "新界-葵涌",
-    "contactName": "OS-深圳",
-    "status": "",
-    "transportQty": ""
-  },
-  {
     "recordId": "reczz28lL0vZYigh",
     "docNumber": "HKLDN26120634",
     "customerName": "Labware Company Limited",
@@ -27641,9 +27632,9 @@
   {
     "recordId": "reczz28lM38NCIYk",
     "docNumber": "HKLSI26120600",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Intertek Testing Services Hong Kong Limited - Hardline Department",
+    "shipToAddress": "九龍-長沙灣",
+    "contactName": "Ng King Kwok",
     "status": "",
     "transportQty": ""
   }
