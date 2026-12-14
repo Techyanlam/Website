@@ -27540,24 +27540,6 @@
     "transportQty": ""
   },
   {
-    "recordId": "reczz28lL0vZaO9s",
-    "docNumber": "HKLDN26120455",
-    "customerName": "Labware Company Limited",
-    "shipToAddress": "新界-葵涌",
-    "contactName": "OS-Macau",
-    "status": "",
-    "transportQty": ""
-  },
-  {
-    "recordId": "reczz28lL0vZaJx4",
-    "docNumber": "HKLDN26120456",
-    "customerName": "Labware Company Limited",
-    "shipToAddress": "新界-葵涌",
-    "contactName": "OS-Macau",
-    "status": "",
-    "transportQty": ""
-  },
-  {
     "recordId": "reczz28lL0vZbKoG",
     "docNumber": "HKLDN26120636",
     "customerName": "Labware Company Limited",
@@ -27632,9 +27614,9 @@
   {
     "recordId": "reczz28lL0vZbmEN",
     "docNumber": "HKLSI26120594",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Bi Kong / Jacky Poon",
     "status": "",
     "transportQty": ""
   },
