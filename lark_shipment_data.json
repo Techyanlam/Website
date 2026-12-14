@@ -27497,18 +27497,18 @@
   {
     "recordId": "reczz28lFcSmwmV9",
     "docNumber": "HKLSI26120588",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港-港大",
+    "contactName": "Prof. JunZhi Liu",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28lFcSmxXWi",
     "docNumber": "HKLSI26120589",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Alex Yip",
     "status": "",
     "transportQty": ""
   }
