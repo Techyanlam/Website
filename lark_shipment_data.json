@@ -27826,5 +27826,32 @@
     "contactName": "Kenneth Lau",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lfuvwGaYL",
+    "docNumber": "HKLSI26120624",
+    "customerName": "The University of Hong Kong - Department of Earth Sciences",
+    "shipToAddress": "香港-港大",
+    "contactName": "Leon Cai / Flora Paau",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lfvDaWWL2",
+    "docNumber": "HKLSI26120625",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lfvynKSgZ",
+    "docNumber": "HKLSI26120626",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
