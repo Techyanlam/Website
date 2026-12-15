@@ -27713,16 +27713,16 @@
   {
     "recordId": "reczz28ldr45bSIg",
     "docNumber": "HKLSI26120612",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Baptist University - Department of Chemistry",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Mr. Mak",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28ldr45b4BY",
     "docNumber": "HKLSI26120613",
-    "customerName": "The Hong Kong Polytechnic University - University Research Facility in Life Sciences (ULS)",
+    "customerName": "Hong Kong Baptist University - Department of Chemistry",
     "shipToAddress": "九龍-理大",
     "contactName": "Ken Chan",
     "status": "",
@@ -27733,7 +27733,7 @@
     "docNumber": "HKLDN26120718",
     "customerName": "Labware (Macau) Company Limited",
     "shipToAddress": "OS-Macau",
-    "contactName": "Labware (Macau) Company Limited",
+    "contactName": "OS-Macau",
     "status": "",
     "transportQty": ""
   },
@@ -27760,7 +27760,7 @@
     "docNumber": "HKLSI26120616",
     "customerName": "The University of Hong Kong - Department of Chemistry",
     "shipToAddress": "香港-港大",
-    "contactName": "Kelly Lee",
+    "contactName": "Liting He (CYMC308)",
     "status": "",
     "transportQty": ""
   },
@@ -27769,25 +27769,25 @@
     "docNumber": "HKLSI26120618",
     "customerName": "The University of Hong Kong - Department of Chemistry",
     "shipToAddress": "香港-港大",
-    "contactName": "Kelly Lee",
+    "contactName": "Liting He (CYMC308)",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28ldr45b0fL",
     "docNumber": "HKLSI26120619",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港-港大",
+    "contactName": "Liting He (CYMC308)",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28ldr45ZDWW",
     "docNumber": "HKLSI26120620",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港-港大",
+    "contactName": "Liting He (CYMC308)",
     "status": "",
     "transportQty": ""
   },
@@ -27803,15 +27803,24 @@
   {
     "recordId": "reczz28ldr45b4z8",
     "docNumber": "HKLSI26120621",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港-港大",
+    "contactName": "Liting He (CYMC308)",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28ldr45bWGM",
     "docNumber": "HKLSI26120622",
+    "customerName": "Queen Elizabeth School",
+    "shipToAddress": "九龍-旺角",
+    "contactName": "Mr. TS TAN",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lfIZzHw0J",
+    "docNumber": "HKLSI26120623",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
