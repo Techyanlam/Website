@@ -27668,17 +27668,17 @@
   {
     "recordId": "reczz28ldr45ZxM9",
     "docNumber": "HKLDN26120713",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Quantum AI Lab Limited",
+    "shipToAddress": "香港-港大",
+    "contactName": "Sarah Chow",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28ldr45ajlo",
     "docNumber": "HKLDN26120714",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "Hong Kong Quantum AI Lab Limited",
+    "shipToAddress": "Hong Kong Quantum AI Lab Limited",
     "contactName": "",
     "status": "",
     "transportQty": ""
