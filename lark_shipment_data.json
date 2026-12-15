@@ -27535,7 +27535,7 @@
     "docNumber": "HKLDN26120701",
     "customerName": "Labware Company Limited",
     "shipToAddress": "新界-葵涌",
-    "contactName": "OS-Macau",
+    "contactName": "ROY",
     "status": "",
     "transportQty": ""
   },
@@ -27544,7 +27544,7 @@
     "docNumber": "HKLDN26120636",
     "customerName": "Labware Company Limited",
     "shipToAddress": "新界-葵涌",
-    "contactName": "OS-Macau",
+    "contactName": "ROY",
     "status": "",
     "transportQty": ""
   },
@@ -27553,7 +27553,7 @@
     "docNumber": "HKLDN26120634",
     "customerName": "Labware Company Limited",
     "shipToAddress": "新界-葵涌",
-    "contactName": "OS-Macau",
+    "contactName": "ROY",
     "status": "",
     "transportQty": ""
   },
@@ -27600,7 +27600,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Kelvin Lee",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28lL0vZbmEN",
@@ -27609,7 +27609,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Bi Kong / Jacky Poon",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28lL0vZZ3ak",
