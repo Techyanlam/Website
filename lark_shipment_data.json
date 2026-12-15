@@ -19968,7 +19968,7 @@
     "shipToAddress": "九龍-城大",
     "contactName": "KWONG Hoi Kwan / CHENG See Wai",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28YH3kb6Blt",
@@ -26898,7 +26898,7 @@
     "shipToAddress": "新界-屯門",
     "contactName": "Ella Hui",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28jNvWeu8aP",
@@ -27141,7 +27141,7 @@
     "shipToAddress": "九龍-荔枝角",
     "contactName": "Edward Shek",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28jh2MjuArF",
@@ -27240,7 +27240,7 @@
     "shipToAddress": "新界-中大",
     "contactName": "Felix Yeung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28jleAfjW0R",
@@ -27249,7 +27249,7 @@
     "shipToAddress": "新界-大埔",
     "contactName": "Ricky Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28jleJ55GS7",
@@ -27258,7 +27258,7 @@
     "shipToAddress": "新界-大埔",
     "contactName": "Ricky Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28jlgUYcgOh",
@@ -27465,7 +27465,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Kirk Ngo",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28lFcQoHxHG",
@@ -27474,7 +27474,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Hilman Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28lFcSmwtwf",
@@ -27510,7 +27510,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Alex Yip",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28lL0sqMk1X",
@@ -27519,7 +27519,7 @@
     "shipToAddress": "九龍-九龍灣",
     "contactName": "Zoey Lam",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28lL0vZcL0o",
@@ -27528,7 +27528,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Ka Kin Fung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28lL0vZaWNj",
@@ -27537,7 +27537,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "ROY",
     "status": "",
-    "transportQty": ""
+    "transportQty": "6"
   },
   {
     "recordId": "reczz28lL0vZbKoG",
@@ -27546,7 +27546,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "ROY",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28lL0vZYigh",
@@ -27555,7 +27555,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "ROY",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28lL0vZcG3m",
@@ -27627,7 +27627,7 @@
     "shipToAddress": "九龍-荔枝角",
     "contactName": "Cynthia Lee",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28lM38NCIYk",
@@ -27636,7 +27636,7 @@
     "shipToAddress": "九龍-長沙灣",
     "contactName": "Ng King Kwok",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28ldr3710nY",
@@ -27878,6 +27878,15 @@
     "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
     "shipToAddress": "新界-大埔",
     "contactName": "Alice Chow",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lj2wLHt3C",
+    "docNumber": "HKLSI26120632",
+    "customerName": "City University of Hong Kong - Finance Office (Procurement)",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Chemical Receipt Point",
     "status": "",
     "transportQty": ""
   }
