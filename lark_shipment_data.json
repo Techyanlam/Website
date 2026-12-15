@@ -27853,5 +27853,32 @@
     "contactName": "Andrew Leung",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lgPcTntI4",
+    "docNumber": "HKLSI26120629",
+    "customerName": "The Hong Kong and China Gas Company Limited",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Mr CK Li",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lgPnJYDXC",
+    "docNumber": "HKLSI26120630",
+    "customerName": "Synco (Hong Kong) Ltd",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Herman Ho",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28lgQ2OfnNs",
+    "docNumber": "HKLSI26120631",
+    "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Alice Chow",
+    "status": "",
+    "transportQty": ""
   }
 ]
