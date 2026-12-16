@@ -28330,5 +28330,23 @@
     "contactName": "Rosana Poon",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m9K9VbT76",
+    "docNumber": "HKLSI26120689",
+    "customerName": "Hong Kong Baptist University - School of Chinese Medicine",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Sophy Pan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m9KANKCQW",
+    "docNumber": "HKLDN26120753",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
