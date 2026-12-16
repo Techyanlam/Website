@@ -27906,7 +27906,7 @@
     "shipToAddress": "九龍-城大",
     "contactName": "Mr. NG Yeuk Sze Aaron",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28lm8V679HW",
@@ -27924,7 +27924,7 @@
     "shipToAddress": "九龍-城大",
     "contactName": "Mr. Aaron NG",
     "status": "",
-    "transportQty": ""
+    "transportQty": "4"
   },
   {
     "recordId": "reczz28m2EMy6y3O",
@@ -27933,7 +27933,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Winnie",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m2eaZTRhe",
@@ -27942,7 +27942,7 @@
     "shipToAddress": "新界-元朗",
     "contactName": "Fung Tsang",
     "status": "",
-    "transportQty": ""
+    "transportQty": "7"
   },
   {
     "recordId": "reczz28m3vArHA6y",
@@ -27951,7 +27951,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Andy Hung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m3zdVMEDH",
@@ -27960,16 +27960,16 @@
     "shipToAddress": "新界-沙田",
     "contactName": "SU, Haiyun",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m6sMgMsCu",
-    "docNumber": "HKLDN26120772",
+    "docNumber": "HKLSI26120665",
     "customerName": "Hong Kong Baptist University - Department of Physics",
     "shipToAddress": "九龍-九龍塘",
     "contactName": "Mr Wong, Ming Yin",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m6sNTmIC4",
@@ -27978,7 +27978,7 @@
     "shipToAddress": "九龍-將軍澳",
     "contactName": "Ms Tracy Lai Chui-ying",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m6sNTm8ui",
@@ -27996,7 +27996,7 @@
     "shipToAddress": "九龍-將軍澳",
     "contactName": "Ms Tracy Lai Chui-ying",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m6sNTr2Mf",
@@ -28014,7 +28014,7 @@
     "shipToAddress": "九龍-將軍澳",
     "contactName": "Dr. Alexander Leung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m6sNTqpEO",
@@ -28023,7 +28023,7 @@
     "shipToAddress": "九龍-將軍澳",
     "contactName": "Dr. Alexander Leung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m6sNTsE9F",
@@ -28041,7 +28041,7 @@
     "shipToAddress": "新界-中大",
     "contactName": "Daisy Wong / Fion Chuang",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m7qr5nsr9",
@@ -28050,7 +28050,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Ben Wong Tin Yan / Zhang Lichun ",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m7qrqalvs",
@@ -28059,7 +28059,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "He Yi ​65606503/Alexis 54847665",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m8JUXyR95",
@@ -28320,7 +28320,7 @@
     "shipToAddress": "九龍-九龍灣",
     "contactName": "Ning Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28m8yqnWLHW",
@@ -28329,7 +28329,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Rosana Poon",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m9K9VbT76",
@@ -28338,7 +28338,7 @@
     "shipToAddress": "九龍-浸大",
     "contactName": "Sophy Pan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m9KANKCQW",
@@ -28346,6 +28346,24 @@
     "customerName": "Bio-Link HK Ltd",
     "shipToAddress": "九龍-觀塘",
     "contactName": "梁浩昇老師",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m9w2shL6Z",
+    "docNumber": "HKLDN26120759",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m9w3eBCiJ",
+    "docNumber": "HKLSI26120692",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
