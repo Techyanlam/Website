@@ -27961,5 +27961,77 @@
     "contactName": "SU, Haiyun",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m6sMgMsCu",
+    "docNumber": "HKLDN26120772",
+    "customerName": "Hong Kong Baptist University - Department of Physics",
+    "shipToAddress": "九龍-九龍塘",
+    "contactName": "Mr Wong, Ming Yin",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m6sNTmIC4",
+    "docNumber": "HKLDN27060011",
+    "customerName": "Department of Health - Government Chinese Medicines Testing Institute",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m6sNTm8ui",
+    "docNumber": "HKLDN27060006",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m6sNTmURh",
+    "docNumber": "HKLDN26120525",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m6sNTr2Mf",
+    "docNumber": "HKLDN26110589",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m6sNTqDSB",
+    "docNumber": "HKLDN26110577",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m6sNTqpEO",
+    "docNumber": "HKLDN26110366",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m6sNTsE9F",
+    "docNumber": "HKLDN26110363",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
