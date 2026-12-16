@@ -27975,7 +27975,7 @@
     "recordId": "reczz28m6sNTmIC4",
     "docNumber": "HKLDN27060011",
     "customerName": "Department of Health - Government Chinese Medicines Testing Institute",
-    "shipToAddress": " 2/F, 3 Pak Shing Kok Road, Tseung Kwan O, New Territories",
+    "shipToAddress": "九龍-將軍澳",
     "contactName": "Ms Tracy Lai Chui-ying",
     "status": "",
     "transportQty": ""
@@ -27983,9 +27983,9 @@
   {
     "recordId": "reczz28m6sNTm8ui",
     "docNumber": "HKLDN27060006",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Department of Health - Government Chinese Medicines Testing Institute",
+    "shipToAddress": "九龍-將軍澳",
+    "contactName": "Ms May Chan / Ms Mona Lau",
     "status": "",
     "transportQty": ""
   },
