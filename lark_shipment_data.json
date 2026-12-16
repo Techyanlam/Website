@@ -27943,5 +27943,14 @@
     "contactName": "Fung Tsang",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m3vArHA6y",
+    "docNumber": "HKLSI26120646",
+    "customerName": "Hong Kong Light-Emitting Molecular Materials Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Andy Hung",
+    "status": "",
+    "transportQty": ""
   }
 ]
