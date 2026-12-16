@@ -28005,7 +28005,7 @@
     "shipToAddress": "九龍-將軍澳",
     "contactName": "Dr. Alexander Leung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m6sNTqDSB",
@@ -28032,7 +28032,7 @@
     "shipToAddress": "九龍-將軍澳",
     "contactName": "Ms Tracy Lai Chui-ying",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28m7dq3RZqL",
@@ -28352,6 +28352,33 @@
   {
     "recordId": "reczz28m9w2shL6Z",
     "docNumber": "HKLDN26120759",
+    "customerName": "The University of Hong Kong - Department of Mechanical Engineering",
+    "shipToAddress": "香港-港大",
+    "contactName": "Kehao Zeng / Ringo Liu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28m9w3eBCiJ",
+    "docNumber": "HKLSI26120692",
+    "customerName": "G.T (Ellen Yeung) College",
+    "shipToAddress": "九龍-將軍澳",
+    "contactName": "Jennifer Tam",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mA2ieYnf7",
+    "docNumber": "HKLDN26120770",
+    "customerName": "Department of Health - Government Chinese Medicines Testing Institute",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mA2jTUSa8",
+    "docNumber": "HKLDN26120773",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
@@ -28359,8 +28386,17 @@
     "transportQty": ""
   },
   {
-    "recordId": "reczz28m9w3eBCiJ",
-    "docNumber": "HKLSI26120692",
+    "recordId": "reczz28mA2jTWGDk",
+    "docNumber": "HKLDN26120775",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mA46ufNCR",
+    "docNumber": "HKLDN26120776",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
