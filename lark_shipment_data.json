@@ -28101,7 +28101,7 @@
     "recordId": "reczz28m8JYLzcK5",
     "docNumber": "HKLSI26120652",
     "customerName": "City University of Hong Kong - State Key Laboratory of Marine Environmental Health (SKLMEH)",
-    "shipToAddress": "P5840 (Lift 17, 5/F), Yeung Kin Man Academic Building, 83 Tat Chee Avenue, Kowloon, Hong Kong SAR Hong Kong",
+    "shipToAddress": "九龍-城大",
     "contactName": "Mr. Aaron NG",
     "status": "",
     "transportQty": ""
@@ -28109,16 +28109,16 @@
   {
     "recordId": "reczz28m8JdUVhL0",
     "docNumber": "HKLSI26120653",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Chinese University of Hong Kong-Earth System Science Programme, Faculty of Science",
+    "shipToAddress": "新界-中大",
+    "contactName": "Mandy So",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28m8JeCAvlR",
     "docNumber": "HKLSI26120654",
-    "customerName": "",
+    "customerName": "Tung Wah College",
     "shipToAddress": "",
     "contactName": "",
     "status": "",
