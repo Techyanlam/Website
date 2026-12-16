@@ -28281,16 +28281,16 @@
     "recordId": "reczz28m8K514vFE",
     "docNumber": "HKLSI26120685",
     "customerName": "Kowloon West Cluster - Princess Margaret Hospital",
-    "shipToAddress": "",
-    "contactName": "",
+    "shipToAddress": "新界-葵涌",
+    "contactName": "Ms Fannie Lee",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28m8K518bNe",
     "docNumber": "HKLSI26120686",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港大學莊月明化學大樓LG107室",
     "contactName": "",
     "status": "",
     "transportQty": ""
