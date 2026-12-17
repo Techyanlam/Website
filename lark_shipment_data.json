@@ -27987,7 +27987,7 @@
     "shipToAddress": "九龍-將軍澳",
     "contactName": "Ms May Chan / Ms Mona Lau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28m6sNTmURh",
@@ -28418,6 +28418,15 @@
     "customerName": "DTOT BIOLOGICS LIMITED",
     "shipToAddress": "新界-沙田",
     "contactName": "Zeyue Li, PI, Prof. Nathalie Wong",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mTTntvX3O",
+    "docNumber": "HKLSI26120705",
+    "customerName": "City University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "九龍-城大",
+    "contactName": "CHAN Shing Lun",
     "status": "",
     "transportQty": ""
   }
