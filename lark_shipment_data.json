@@ -28438,5 +28438,86 @@
     "contactName": "Ken Chan",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXHnY6J4i",
+    "docNumber": "HKLSI26120708",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Mr Terry Fon",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXHoOs6tj",
+    "docNumber": "HKLDN26120732",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXHoOv4H0",
+    "docNumber": "HKLSI26120710",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXHoOtxOA",
+    "docNumber": "HKLDN26120789",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXHoOufT9",
+    "docNumber": "HKLDN26120733",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXHoOvFC1",
+    "docNumber": "HKLDN26120734",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXHoOs1mG",
+    "docNumber": "HKLSI26120715",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXHoOsxb5",
+    "docNumber": "HKLSI26120716",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXHoOsQ0k",
+    "docNumber": "HKLSI26120717",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
