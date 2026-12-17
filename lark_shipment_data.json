@@ -28429,5 +28429,14 @@
     "contactName": "CHAN Shing Lun",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mTcnkmnjF",
+    "docNumber": "HKLSI26120706",
+    "customerName": "The Hong Kong Polytechnic University - Department of Life Science (LS)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
   }
 ]
