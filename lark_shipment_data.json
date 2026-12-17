@@ -28591,5 +28591,23 @@
     "contactName": "Prof. Michael CHAN / Rachel CHING",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mZ0LTWC12",
+    "docNumber": "HKLSI26120728",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Alex Yip",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mZ0MOBQ4A",
+    "docNumber": "HKLSI26120730",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
