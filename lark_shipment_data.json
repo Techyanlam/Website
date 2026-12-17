@@ -28528,5 +28528,23 @@
     "contactName": "Liting He (CYMC308)",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXtgrUHCC",
+    "docNumber": "HKLSI26120721",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港-港大",
+    "contactName": "Chun Kit Chan (CYMC203)",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXthda9x6",
+    "docNumber": "HKLSI26120722",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
