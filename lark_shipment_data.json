@@ -28460,9 +28460,9 @@
   {
     "recordId": "reczz28mXHoOv4H0",
     "docNumber": "HKLSI26120710",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Ecospace-Kum Shing Joint Venture",
+    "shipToAddress": "新界-青衣",
+    "contactName": "Wendy Wong ",
     "status": "",
     "transportQty": ""
   },
@@ -28514,6 +28514,15 @@
   {
     "recordId": "reczz28mXHoOsQ0k",
     "docNumber": "HKLSI26120717",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mXTM36WOx",
+    "docNumber": "HKLSI26120719",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
