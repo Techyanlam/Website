@@ -28703,9 +28703,9 @@
   {
     "recordId": "reczz28msA8QcIVL",
     "docNumber": "HKLSI26120740",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Fortune Pharmacal Co. Limited",
+    "shipToAddress": "新界-元朗",
+    "contactName": "Jos Ki",
     "status": "",
     "transportQty": ""
   },
@@ -28922,6 +28922,15 @@
     "customerName": "Hong Kong Productivity Council - Green Living and Innovation Division (GID)",
     "shipToAddress": "九龍-九龍塘",
     "contactName": "ZHAO, Nicole Xinyue",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mu4Bfxjck",
+    "docNumber": "HKLSI26120767",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
