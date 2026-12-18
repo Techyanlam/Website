@@ -28936,10 +28936,28 @@
   },
   {
     "recordId": "reczz28musGa10rJ",
-    "docNumber": "",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "docNumber": "HKLSI26120770",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Mr Eric Sze",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28musc83FPO",
+    "docNumber": "HKLSI26120771",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Mr Eric Sze",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28musc84iEK",
+    "docNumber": "HKLSI26120772",
+    "customerName": "City University of Hong Kong - State Key Laboratory of Marine Environmental Health (SKLMEH)",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Mr. Aaron NG",
     "status": "",
     "transportQty": ""
   }
