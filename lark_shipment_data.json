@@ -28978,5 +28978,14 @@
     "contactName": "Ms. Betty Lee",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28mvjoShxqO",
+    "docNumber": "HKLSI26120776",
+    "customerName": "Hong Kong Baptist University - Department of Chemistry",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Qi MIAO",
+    "status": "",
+    "transportQty": ""
   }
 ]
