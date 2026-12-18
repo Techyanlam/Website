@@ -28686,7 +28686,7 @@
     "recordId": "reczz28mrToN8uuh",
     "docNumber": "HKLSI26120747",
     "customerName": "The University of Hong Kong - Department of Materials and Energy",
-    "shipToAddress": "Pokfulam Road, Pokfulam, Tech Landmark III D506 Hong Kong",
+    "shipToAddress": "香港-港大",
     "contactName": "Yanpei Song",
     "status": "",
     "transportQty": ""
@@ -28694,9 +28694,9 @@
   {
     "recordId": "reczz28mrToN97ZP",
     "docNumber": "LTSG26120013",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Yee Lim office",
+    "shipToAddress": "新界-葵涌",
+    "contactName": "Winnie",
     "status": "",
     "transportQty": ""
   }
