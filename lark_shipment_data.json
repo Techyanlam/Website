@@ -28929,8 +28929,17 @@
     "recordId": "reczz28mu4Bfxjck",
     "docNumber": "HKLSI26120767",
     "customerName": "Technic (China-HK) Ltd",
-    "shipToAddress": "UT A&B 2/F BLK 1 WAH FUNG IND CTR, 33-39 KWAI FUNG CRESCENT 33-39 KWAI FUNG CRESCENT KWAI CHUNG",
+    "shipToAddress": "新界-葵涌",
     "contactName": "Kirk Ngo",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28musGa10rJ",
+    "docNumber": "",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
