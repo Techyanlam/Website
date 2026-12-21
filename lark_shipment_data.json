@@ -29091,7 +29091,7 @@
     "recordId": "reczz28o5gepAz63",
     "docNumber": "HKLSI26120794",
     "customerName": "Hong Kong Baptist University - Department of Chemistry",
-    "shipToAddress": "溫仁才大樓W1304室",
+    "shipToAddress": "九龍-浸大",
     "contactName": "Mr. Mak",
     "status": "",
     "transportQty": ""
@@ -29099,9 +29099,9 @@
   {
     "recordId": "reczz28o5gfYbqFe",
     "docNumber": "HKLSI26120797",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Korean International School",
+    "shipToAddress": "香港-西灣河",
+    "contactName": "David Kang",
     "status": "",
     "transportQty": ""
   }
