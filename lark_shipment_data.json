@@ -29023,5 +29023,41 @@
     "contactName": "Zhu Lihui",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o1WCfR3CF",
+    "docNumber": "HKLDN26120887",
+    "customerName": "Hong Kong Quantum AI Lab Limited",
+    "shipToAddress": "香港-港大",
+    "contactName": "Sarah Chow",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o1WDPZeMA",
+    "docNumber": "HKLDN26120888",
+    "customerName": "Laboratory for Synthetic Chemistry and Chemical Biology Limited ",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Dr. Tang Zhou",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o1WDPaLLp",
+    "docNumber": "HKLDN26120889",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o1WDPWTMj",
+    "docNumber": "HKLSI26120791",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
