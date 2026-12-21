@@ -29153,18 +29153,18 @@
   {
     "recordId": "reczz28o7C9T2K0C",
     "docNumber": "HKLSI26120816",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "QIMA Testing (HK) Limited",
+    "shipToAddress": "九龍-觀塘",
+    "contactName": "Kevin Chan",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28o7C9T2dHN",
     "docNumber": "HKLSI26120817",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Mr Eric Sze",
     "status": "",
     "transportQty": ""
   }
