@@ -29001,7 +29001,7 @@
     "recordId": "reczz28o15dMlRmv",
     "docNumber": "HKLSI26120786",
     "customerName": "FSE Environmental Laboratory Services Limited",
-    "shipToAddress": "柴灣利眾街29-31號合時工廠大廈6樓B室",
+    "shipToAddress": "香港-柴灣",
     "contactName": "Ivan Lee",
     "status": "",
     "transportQty": ""
@@ -29009,9 +29009,9 @@
   {
     "recordId": "reczz28o15eAdOpp",
     "docNumber": "HKLDN26120885",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Quantum AI Lab Limited",
+    "shipToAddress": "新界-沙田",
+    "contactName": "Andy Hung",
     "status": "",
     "transportQty": ""
   },
