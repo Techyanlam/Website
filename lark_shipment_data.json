@@ -29104,5 +29104,68 @@
     "contactName": "David Kang",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o7BxH4eyP",
+    "docNumber": "HKLSI26120805",
+    "customerName": "The China Engineers, Limited",
+    "shipToAddress": "新界-元朗",
+    "contactName": "James Zhou",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o7C8NvA0q",
+    "docNumber": "HKLSI26120806",
+    "customerName": "CMA Industrial Development Foundation Limited",
+    "shipToAddress": "新界-火炭",
+    "contactName": "Ms Melody Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o7C9T4Qzl",
+    "docNumber": "HKLSI26120808",
+    "customerName": "QIMA Testing (HK) Limited",
+    "shipToAddress": "九龍觀塘敬業街61-63號 利維大廈3樓",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o7C9T3kXC",
+    "docNumber": "HKLSI26120810",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o7C9T1klo",
+    "docNumber": "HKLSI26120814",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o7C9T2K0C",
+    "docNumber": "HKLSI26120816",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o7C9T2dHN",
+    "docNumber": "HKLSI26120817",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
