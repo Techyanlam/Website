@@ -28996,5 +28996,32 @@
     "contactName": "Ka Lung Hung",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o15dMlRmv",
+    "docNumber": "HKLSI26120786",
+    "customerName": "FSE Environmental Laboratory Services Limited",
+    "shipToAddress": "柴灣利眾街29-31號合時工廠大廈6樓B室",
+    "contactName": "Ivan Lee",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o15eAdOpp",
+    "docNumber": "HKLDN26120885",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o15eAfJn4",
+    "docNumber": "HKLDN26120886",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
