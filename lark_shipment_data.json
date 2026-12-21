@@ -29203,5 +29203,59 @@
     "contactName": "Wu Di",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o86jGpblm",
+    "docNumber": "HKLSI26120822",
+    "customerName": "The Hong Kong Polytechnic University - School of Fashion and Textiles",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o86k3yBIM",
+    "docNumber": "HKLSI26120823",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o86k3zg6N",
+    "docNumber": "HKLSI26120824",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o86k3z2Dt",
+    "docNumber": "HKLSI26120825",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o86k41sTO",
+    "docNumber": "HKLSI26120826",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o86xvxXR9",
+    "docNumber": "HKLSI26120827",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
