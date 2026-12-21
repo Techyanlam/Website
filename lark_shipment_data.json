@@ -28572,7 +28572,7 @@
     "shipToAddress": "九龍-理大",
     "contactName": "Ken Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28mYvUn0quz",
@@ -28995,7 +28995,7 @@
     "shipToAddress": "九龍-理大",
     "contactName": "Ka Lung Hung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o15dMlRmv",
@@ -29058,7 +29058,7 @@
     "shipToAddress": "九龍-浸大",
     "contactName": "Michelle Li Huishan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o36GZLqMm",
@@ -29094,7 +29094,7 @@
     "shipToAddress": "九龍-浸大",
     "contactName": "Mr. Mak",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o5gfYbqFe",
@@ -29300,6 +29300,15 @@
     "customerName": "Government Laboratory - Pharmacentical Chemistry (PC)",
     "shipToAddress": "九龍-荔枝角",
     "contactName": "Dr Jessica Lam",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28o9FxNEW0G",
+    "docNumber": "HKLSI26120832",
+    "customerName": "Vickmans Laboratories Limited",
+    "shipToAddress": "九龍-觀塘",
+    "contactName": "Mr Leo Yeung",
     "status": "",
     "transportQty": ""
   }
