@@ -29635,5 +29635,14 @@
     "contactName": "Marco Cheung",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oUYzTKACi",
+    "docNumber": "HKLSI26120864",
+    "customerName": "Hong Kong Light-Emitting Molecular Materials Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Andy Hung",
+    "status": "",
+    "transportQty": ""
   }
 ]
