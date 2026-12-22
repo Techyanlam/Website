@@ -29442,7 +29442,7 @@
     "recordId": "reczz28oSP4DIBNG",
     "docNumber": "HKLSI26120837",
     "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
-    "shipToAddress": "2/F, 10 Dai Wang Street Tai Po Industrial Estate Tai Po\nHK",
+    "shipToAddress": "新界-大埔",
     "contactName": "Paul Lee",
     "status": "",
     "transportQty": ""
@@ -29450,18 +29450,18 @@
   {
     "recordId": "reczz28oSP4wF9GS",
     "docNumber": "HKLSI26120838",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Alan Lam",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28oSPBpmsXr",
     "docNumber": "HKLSI26120843",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Intertek Testing Services Hong Kong Limited - C&E Department ",
+    "shipToAddress": "九龍青山道576號製衣工業中心8字樓B",
+    "contactName": "Cynthia Lee ",
     "status": "",
     "transportQty": ""
   },
