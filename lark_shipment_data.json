@@ -29613,7 +29613,7 @@
     "recordId": "reczz28oSPV0JNM8",
     "docNumber": "HKLSI26120861",
     "customerName": "UL VS Hong Kong Limited - Chemical Department",
-    "shipToAddress": "香港新界葵涌和宜合道63號麗晶中心B座26樓2610室",
+    "shipToAddress": "新界-葵涌",
     "contactName": "Ms Joanne Wong",
     "status": "",
     "transportQty": ""
@@ -29621,17 +29621,17 @@
   {
     "recordId": "reczz28oSPV0JkVc",
     "docNumber": "HKLSI26120862",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Hong Kong University of Science and Technology - Department of Chemistry",
+    "shipToAddress": "九龍-科大",
+    "contactName": "PI Yuzhe",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28oSPZ8jtzJ",
     "docNumber": "HKLSI26120863",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "Fortune Pharmacal Co. Limited",
+    "shipToAddress": "5/F, Safety Godown Industrial Building,",
     "contactName": "",
     "status": "",
     "transportQty": ""
