@@ -29311,5 +29311,14 @@
     "contactName": "Mr Leo Yeung",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oPZa4qiw7",
+    "docNumber": "HKLSI26120835",
+    "customerName": "Hong Kong Light-Emitting Molecular Materials Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Bobby",
+    "status": "",
+    "transportQty": ""
   }
 ]
