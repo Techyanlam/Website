@@ -28932,7 +28932,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Kirk Ngo",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28musGa10rJ",
@@ -28941,7 +28941,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Mr Eric Sze",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28musc83FPO",
@@ -28950,7 +28950,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Mr Eric Sze",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28musc84iEK",
@@ -28959,7 +28959,7 @@
     "shipToAddress": "九龍-城大",
     "contactName": "Mr. Aaron NG",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28muwSrWuv1",
@@ -29067,7 +29067,7 @@
     "shipToAddress": "新界-火炭",
     "contactName": "Carmen Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o3XkHVffg",
@@ -29175,7 +29175,7 @@
     "shipToAddress": "九龍-浸大",
     "contactName": "Mr Wong, Ming Yin",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o7zW63RmA",
@@ -29193,7 +29193,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Ben Wong Tin Yan / Zhang Lichun ",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o7zW63ZId",
@@ -29229,7 +29229,7 @@
     "shipToAddress": "九龍-浸大",
     "contactName": "Mr. Mak",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o86k3z2Dt",
@@ -29238,7 +29238,7 @@
     "shipToAddress": "九龍-浸大",
     "contactName": "Mr. Jim, Eric W H",
     "status": "",
-    "transportQty": ""
+    "transportQty": "4"
   },
   {
     "recordId": "reczz28o86k41sTO",
@@ -29247,7 +29247,7 @@
     "shipToAddress": "新界-大埔",
     "contactName": "Shan Cheng",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o86xvxXR9",
@@ -29256,7 +29256,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Hilman Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o8GpFe157",
@@ -29274,7 +29274,7 @@
     "shipToAddress": "九龍-城大",
     "contactName": "ZHONG Li",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o8GpzxDSe",
@@ -29283,7 +29283,7 @@
     "shipToAddress": "九龍-浸大",
     "contactName": "Mr. Jim, Eric W H",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28o8GpztVBD",
@@ -29292,7 +29292,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Alicia ZHANG",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28o8GpztypZ",
@@ -29310,7 +29310,7 @@
     "shipToAddress": "九龍-觀塘",
     "contactName": "Mr Leo Yeung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28oPZa4qiw7",
@@ -29319,7 +29319,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Bobby",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28oQ3POaAgU",
@@ -29651,6 +29651,15 @@
     "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
     "shipToAddress": "九龍-理大",
     "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oVF2Ep5M3",
+    "docNumber": "HKLSI26120866",
+    "customerName": "Queen Mary Hospital",
+    "shipToAddress": "香港-薄扶林",
+    "contactName": "Alan Li",
     "status": "",
     "transportQty": ""
   }
