@@ -29320,5 +29320,104 @@
     "contactName": "Bobby",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3POaAgU",
+    "docNumber": "LTSG26120009",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIq9kv",
+    "docNumber": "LTSG26120006        ",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIonGG",
+    "docNumber": "LTSG26120008 ",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIwEyp",
+    "docNumber": "HKLDN26120339",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIwB1G",
+    "docNumber": "HKLDN26120569",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIvWbo",
+    "docNumber": "LTSG26120007",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIuCNV",
+    "docNumber": "HKLDN27010002",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIu2cG",
+    "docNumber": "HKLDN26120644",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIv8xM",
+    "docNumber": "HKLDN26110878",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIwnXI",
+    "docNumber": "LTSG26120024",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oQ3QIvkHd",
+    "docNumber": "LTSG26110025",
+    "customerName": "Labware Technology (Shenzhen) Co., Limited",
+    "shipToAddress": "OS-深圳",
+    "contactName": "OS-深圳",
+    "status": "",
+    "transportQty": ""
   }
 ]
