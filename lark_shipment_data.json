@@ -29419,5 +29419,14 @@
     "contactName": "OS-深圳",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oRAXQH3oS",
+    "docNumber": "HKLSI26120846",
+    "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Fuyu Liu",
+    "status": "",
+    "transportQty": ""
   }
 ]
