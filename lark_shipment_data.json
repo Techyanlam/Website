@@ -28302,7 +28302,7 @@
     "shipToAddress": "香港-柴灣",
     "contactName": "Roy So",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28m8ecz41DL",
@@ -28311,7 +28311,7 @@
     "shipToAddress": "香港-柴灣",
     "contactName": "Roy So",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28m8wH4Vp1o",
@@ -29669,6 +29669,15 @@
     "customerName": "Electrical and Mechanical Services Department",
     "shipToAddress": "九龍-九龍灣",
     "contactName": "CHOY Chun-wai",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oWDFxGWM9",
+    "docNumber": "HKLSI26120869",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
