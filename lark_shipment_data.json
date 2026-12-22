@@ -29586,16 +29586,16 @@
     "recordId": "reczz28oSPV0Jevw",
     "docNumber": "HKLSI26120858",
     "customerName": "San Miguel Brewery HK Ltd.",
-    "shipToAddress": "",
-    "contactName": "",
+    "shipToAddress": "新界-元朗",
+    "contactName": "Ms. Joanne Chan",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28oSPV0JExa",
     "docNumber": "HKLSI26120859",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "API Lab Testing Limited",
+    "shipToAddress": "荃灣柴灣角街66-82 號金熊工業中心22樓F及G室",
     "contactName": "",
     "status": "",
     "transportQty": ""
