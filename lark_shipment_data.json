@@ -29644,5 +29644,14 @@
     "contactName": "Andy Hung",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oUeF3uRlW",
+    "docNumber": "HKLSI26120865",
+    "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
   }
 ]
