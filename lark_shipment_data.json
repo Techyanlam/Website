@@ -29460,7 +29460,7 @@
     "recordId": "reczz28oSPBpmsXr",
     "docNumber": "HKLSI26120843",
     "customerName": "Intertek Testing Services Hong Kong Limited - C&E Department ",
-    "shipToAddress": "九龍青山道576號製衣工業中心8字樓B",
+    "shipToAddress": "九龍-荔枝角",
     "contactName": "Cynthia Lee ",
     "status": "",
     "transportQty": ""
@@ -29468,8 +29468,8 @@
   {
     "recordId": "reczz28oSPCjhs8b",
     "docNumber": "HKLSI26120844",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "香港新界粉嶺樂業路25號 安匯中心 5/ F",
     "contactName": "",
     "status": "",
     "transportQty": ""
