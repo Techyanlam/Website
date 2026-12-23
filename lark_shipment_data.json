@@ -29842,5 +29842,14 @@
     "contactName": "Linda Law",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28ouE7umlbJ",
+    "docNumber": "HKLDN26120990",
+    "customerName": "The Hong Kong University of Science and Technology - Department of Ocean Science",
+    "shipToAddress": "九龍-科大",
+    "contactName": "Eric Lau",
+    "status": "",
+    "transportQty": ""
   }
 ]
