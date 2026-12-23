@@ -29851,5 +29851,14 @@
     "contactName": "Eric Lau",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28ouQY5fqRl",
+    "docNumber": "HKLSI26120903",
+    "customerName": "The Hong Kong Polytechnic University - Department of Life Science (LS)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Oscar Mak",
+    "status": "",
+    "transportQty": ""
   }
 ]
