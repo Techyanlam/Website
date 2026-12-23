@@ -29801,6 +29801,15 @@
   {
     "recordId": "reczz28opwghqhCS",
     "docNumber": "HKLSI26120891",
+    "customerName": "Ocean Park Corporation",
+    "shipToAddress": "香港-香港仔",
+    "contactName": "Hilary Ngan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oqE2vO3zF",
+    "docNumber": "HKLSI26120897",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
