@@ -29954,9 +29954,9 @@
   {
     "recordId": "reczz28ovwQhicne",
     "docNumber": "HKLSI26120911",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港-港大",
+    "contactName": "Kelly Lee",
     "status": "",
     "transportQty": ""
   },
@@ -29972,6 +29972,33 @@
   {
     "recordId": "reczz28ovwRUOPod",
     "docNumber": "HKLSI26120928",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28owEnJm4e6",
+    "docNumber": "HKLSI26120932",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28owEo7dbDd",
+    "docNumber": "HKLSI26120935",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28owex3Km9E",
+    "docNumber": "HKLSI26120938",
     "customerName": "",
     "shipToAddress": "",
     "contactName": "",
