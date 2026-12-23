@@ -29883,7 +29883,7 @@
     "recordId": "reczz28ovpaGZzng",
     "docNumber": "HKLSI26120906",
     "customerName": "The Chinese University of Hong Kong - Faculty of Medicine",
-    "shipToAddress": "CU-Med Biobank, Rm 94029, 7/F, Clinical Sciences Building ",
+    "shipToAddress": "新界-中大",
     "contactName": "Marcus Law",
     "status": "",
     "transportQty": ""
@@ -29891,9 +29891,9 @@
   {
     "recordId": "reczz28ovpb7ExqD",
     "docNumber": "HKLSI26120907",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Advanced Biomedical Instrumentation Centre Limited",
+    "shipToAddress": "Unit 1102, 11/F Building 17W of Hong Kong Science Park",
+    "contactName": "Joey Lee",
     "status": "",
     "transportQty": ""
   },
