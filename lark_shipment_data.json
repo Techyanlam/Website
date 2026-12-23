@@ -29680,5 +29680,41 @@
     "contactName": "Yanpei Song",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oovxBOAjo",
+    "docNumber": "HKLSI26120878",
+    "customerName": "The University of Hong Kong - Department of Microbiology",
+    "shipToAddress": "香港-港大",
+    "contactName": "SHI Jialu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oow1hmlOY",
+    "docNumber": "HKLSI26120879",
+    "customerName": "Hop Fat Company",
+    "shipToAddress": "新界-大圍",
+    "contactName": "Jack Lau",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oow7FRN45",
+    "docNumber": "HKLSI26120881",
+    "customerName": "ALS Technichem (HK) Pty Limited - Organic",
+    "shipToAddress": "葵涌永業街1-3號忠信針織中心9樓",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28oowXepPpq",
+    "docNumber": "HKLSI26120884",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
