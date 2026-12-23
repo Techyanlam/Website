@@ -29743,5 +29743,50 @@
     "contactName": "Mr Terry Fon",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28opS0YwU1H",
+    "docNumber": "HKLSI26120885",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Lexie Lau",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28opS64rWFL",
+    "docNumber": "HKLSI26120886",
+    "customerName": "Hong Kong Standards and Testing Centre - TCD",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Ricky Wong ",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28opS6oGDvJ",
+    "docNumber": "HKLSI26120887",
+    "customerName": "Lee Kum Kee Co Ltd.",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Edmond Mok",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28opS6oJaRX",
+    "docNumber": "HKLSI26120888",
+    "customerName": "City University of Hong Kong - State Key Laboratory of Marine Environmental Health (SKLMEH)",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Mr. Aaron NG",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28opS6oHwD3",
+    "docNumber": "HKLSI26120889",
+    "customerName": "Government Laboratory - Controlled Drugs Section",
+    "shipToAddress": "九龍-何文田",
+    "contactName": "Mr. Chan Sui Tai",
+    "status": "",
+    "transportQty": ""
   }
 ]
