@@ -30004,5 +30004,14 @@
     "contactName": "Alex Yip",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28pCdExtAH0",
+    "docNumber": "HKLSI26120950",
+    "customerName": "HIGH PRECISION CHEMICAL TESTING LIMITED",
+    "shipToAddress": "新界-沙田",
+    "contactName": "Henry Kwong",
+    "status": "",
+    "transportQty": ""
   }
 ]
