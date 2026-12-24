@@ -30315,17 +30315,17 @@
     "recordId": "reczz28pDBn5x9TR",
     "docNumber": "HKLSI26120954",
     "customerName": "G.T (Ellen Yeung) College",
-    "shipToAddress": "",
-    "contactName": "",
+    "shipToAddress": "九龍-將軍澳",
+    "contactName": "Selina Cho",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28pDBnmZaDq",
     "docNumber": "HKLSI26120955",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Yicura Holding (HK) Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Hebe Kong",
     "status": "",
     "transportQty": ""
   }
