@@ -30283,5 +30283,50 @@
     "contactName": "Chuk Tsang",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28pDBTbpA1D",
+    "docNumber": "HKLSI26120951",
+    "customerName": "SGS Hong Kong Limited - Central Chemical Laboratory",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Cat Li",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28pDBZlYLHk",
+    "docNumber": "HKLSI26120952",
+    "customerName": "Drainage Services Department",
+    "shipToAddress": "昂船洲昂船路昂船洲污水處理廠行政樓地下 ",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28pDBielxjj",
+    "docNumber": "HKLSI26120953",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28pDBn5x9TR",
+    "docNumber": "HKLSI26120954",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28pDBnmZaDq",
+    "docNumber": "HKLSI26120955",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
