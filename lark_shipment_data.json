@@ -30252,7 +30252,7 @@
     "recordId": "reczz28pCjD9Mo5H",
     "docNumber": "HKLSI26120946",
     "customerName": "HK Elements Limited",
-    "shipToAddress": "新界大圍成運路13-15號樓上集團中心6樓B室",
+    "shipToAddress": "新界-大圍",
     "contactName": "Chuk Tsang",
     "status": "",
     "transportQty": ""
@@ -30260,17 +30260,17 @@
   {
     "recordId": "reczz28pCjD9MczN",
     "docNumber": "HKLSI26120947",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Applied Science and Technology Research Institute Company Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Andrew Wong, Chi Ho",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28pCjD9KZz6",
     "docNumber": "HKLSI26120948",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "Jean - Marie Pharmacal Co. Limited",
+    "shipToAddress": "大埔工業村大富街12號 GMP 中心M樓",
     "contactName": "",
     "status": "",
     "transportQty": ""
