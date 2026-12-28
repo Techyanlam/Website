@@ -30665,18 +30665,18 @@
   {
     "recordId": "reczz28qpbRnwDd2",
     "docNumber": "HKLSI26120992",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Advanced Biomedical Instrumentation Centre Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Joey Lee",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28qpbRnwh8y",
     "docNumber": "HKLSI26120993",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Baptist University - Department of Chemistry",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Andrew ZHUANG",
     "status": "",
     "transportQty": ""
   },
