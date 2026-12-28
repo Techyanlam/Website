@@ -26358,7 +26358,7 @@
     "shipToAddress": "香港-港大",
     "contactName": "Sam Tang",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28jHX9Tghmz",
@@ -29076,7 +29076,7 @@
     "shipToAddress": "九龍-將軍澳",
     "contactName": "Miss YUEN Wai Yu, Vivian",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28o40NErsjq",
@@ -30489,14 +30489,23 @@
     "shipToAddress": "新界-青衣",
     "contactName": "MS. NICOLE HO / TEL NO.: 29427419",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28qobaEXGA5",
     "docNumber": "HKLSI26120430",
     "customerName": "Dentz HK LTD",
-    "shipToAddress": "4B, 4/F, Prince Philip Dental Hospital, 34 Hospital Road",
+    "shipToAddress": "香港-西營盤",
     "contactName": " Ringo Kwok",
+    "status": "",
+    "transportQty": "2"
+  },
+  {
+    "recordId": "reczz28qosVQH2MC",
+    "docNumber": "HKLSI27010007",
+    "customerName": "The Chinese University of Hong Kong-Earth System Science Programme, Faculty of Science",
+    "shipToAddress": "新界-中大",
+    "contactName": "Carmen HUI",
     "status": "",
     "transportQty": ""
   }
