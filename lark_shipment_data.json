@@ -29823,7 +29823,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Winnie",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28otXINCrF3",
@@ -31010,6 +31010,15 @@
     "customerName": "Vitasoy International Holdings Limited",
     "shipToAddress": "新界-屯門",
     "contactName": "Ella Hui",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28quAQZs9E5",
+    "docNumber": "HKLSI26121046",
+    "customerName": "Center for Neuromusculoskeletal Restorative Medicine Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Zhenghua Li (PI: prof. Wan Chao)",
     "status": "",
     "transportQty": ""
   }
