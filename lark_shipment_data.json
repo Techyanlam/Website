@@ -30508,5 +30508,50 @@
     "contactName": "Carmen HUI",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qpPnX3Djo",
+    "docNumber": "HKLDN26121007",
+    "customerName": "The Hong Kong Polytechnic University – Department of Food Science and Nutrition(FSN)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Kathy Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qpPoSaEdm",
+    "docNumber": "HKLSI26121006",
+    "customerName": "Innovation and Technology Commission",
+    "shipToAddress": "九龍-將軍澳",
+    "contactName": "Jason Cheng",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qpPoSdBRO",
+    "docNumber": "HKLDN26121021",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qpPoSaUTS",
+    "docNumber": "HKLSI26121010",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qpPoSca4h",
+    "docNumber": "HKLDN26121066",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
