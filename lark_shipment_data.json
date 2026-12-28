@@ -30832,5 +30832,14 @@
     "contactName": "Felix Lo",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qrr3hPDc4",
+    "docNumber": "HKLSI26121025",
+    "customerName": "ALS Technichem (HK) Pty Limited - Organic",
+    "shipToAddress": "新界-葵涌",
+    "contactName": "Alvin Wong",
+    "status": "",
+    "transportQty": ""
   }
 ]
