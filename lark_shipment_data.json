@@ -30454,5 +30454,32 @@
     "contactName": "Youlin Guo (KBS8N02",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qnQyHFlNK",
+    "docNumber": "HKLSI26120978",
+    "customerName": "The Hong Kong Applied Science and Technology Research Institute - Material & Packaging Technologies Group",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Mr Franky Hau",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qnQz3SZ6U",
+    "docNumber": "HKLSI26120979",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qnQz3T30S",
+    "docNumber": "HKLSI26120981",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
