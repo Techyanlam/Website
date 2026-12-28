@@ -28608,7 +28608,7 @@
     "shipToAddress": "香港-港大",
     "contactName": "Yan Lam",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28mpNXJYzXf",
@@ -30381,7 +30381,7 @@
     "shipToAddress": "*",
     "contactName": "*",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28qmcFQvMpS",
@@ -31019,6 +31019,15 @@
     "customerName": "Center for Neuromusculoskeletal Restorative Medicine Limited",
     "shipToAddress": "新界-科學園",
     "contactName": "Zhenghua Li (PI: prof. Wan Chao)",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28quzjzph7O",
+    "docNumber": "HKLSI26121047",
+    "customerName": "City University of Hong Kong - State Key Laboratory of Marine Environmental Health (SKLMEH)",
+    "shipToAddress": "九龍-城大",
+    "contactName": "Mr. Aaron NG",
     "status": "",
     "transportQty": ""
   }
