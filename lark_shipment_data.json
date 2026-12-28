@@ -30559,16 +30559,25 @@
     "docNumber": "HKLDN26121022",
     "customerName": "The University of Hong Kong - AIDS Institute",
     "shipToAddress": "香港-港大",
-    "contactName": "",
+    "contactName": "Hallie Kwan",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28qpWOUr8R1",
     "docNumber": "HKLDN26121030",
+    "customerName": "Bio-Link HK Ltd",
+    "shipToAddress": "九龍-觀塘",
+    "contactName": "梁浩昇老師 ",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qpZeoeHZ2",
+    "docNumber": "HKLDN26121069",
     "customerName": "",
     "shipToAddress": "",
-    "contactName": "Hallie Kwan",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
