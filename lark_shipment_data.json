@@ -30557,8 +30557,8 @@
   {
     "recordId": "reczz28qpWNm0wBQ",
     "docNumber": "HKLDN26121022",
-    "customerName": "",
-    "shipToAddress": "",
+    "customerName": "The University of Hong Kong - AIDS Institute",
+    "shipToAddress": "香港-港大",
     "contactName": "",
     "status": "",
     "transportQty": ""
@@ -30568,7 +30568,7 @@
     "docNumber": "HKLDN26121030",
     "customerName": "",
     "shipToAddress": "",
-    "contactName": "",
+    "contactName": "Hallie Kwan",
     "status": "",
     "transportQty": ""
   }
