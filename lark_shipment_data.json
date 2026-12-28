@@ -30998,9 +30998,9 @@
   {
     "recordId": "reczz28qsZTRXPKS",
     "docNumber": "HKLDN27010007",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Quantum AI Lab Limited",
+    "shipToAddress": "香港-港大",
+    "contactName": "Andy Hung",
     "status": "",
     "transportQty": ""
   }
