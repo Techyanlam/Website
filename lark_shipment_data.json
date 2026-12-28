@@ -29751,7 +29751,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Lexie Lau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28opS64rWFL",
@@ -29760,7 +29760,7 @@
     "shipToAddress": "新界-大埔",
     "contactName": "Ricky Wong ",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28opS6oGDvJ",
@@ -29769,7 +29769,7 @@
     "shipToAddress": "新界-大埔",
     "contactName": "Edmond Mok",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28opS6oJaRX",
@@ -29778,7 +29778,7 @@
     "shipToAddress": "九龍-城大",
     "contactName": "Mr. Aaron NG",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28opS6oHwD3",
@@ -29787,7 +29787,7 @@
     "shipToAddress": "九龍-何文田",
     "contactName": "Mr. Chan Sui Tai",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28opwfpy4mZ",
@@ -29850,7 +29850,7 @@
     "shipToAddress": "九龍-科大",
     "contactName": "Eric Lau",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28ouQY5fqRl",
@@ -29886,7 +29886,7 @@
     "shipToAddress": "新界-中大",
     "contactName": "Marcus Law",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28ovpb7ExqD",
@@ -29895,7 +29895,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Joey Lee",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28ovpb7G6uN",
@@ -29913,7 +29913,7 @@
     "shipToAddress": "新界-元朗",
     "contactName": "Nana Fung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28ovpb7DyNX",
@@ -29922,7 +29922,7 @@
     "shipToAddress": "新界-大圍",
     "contactName": "Chuk Tsang",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28ovpb7GlgS",
@@ -29949,7 +29949,7 @@
     "shipToAddress": "新界-元朗",
     "contactName": "Ng Hon YIP",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28ovwQhicne",
@@ -29985,7 +29985,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Mr Eric Sze",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28owEo7dbDd",
@@ -29994,7 +29994,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Mr Eric Sze",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28owex3Km9E",
@@ -30003,7 +30003,7 @@
     "shipToAddress": "新界-粉嶺",
     "contactName": "Alex Yip",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28pCdExtAH0",
@@ -30336,7 +30336,7 @@
     "shipToAddress": "九龍-浸大",
     "contactName": "Ms Lam Yin Ching, Kelly",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28pGdE0Y0b4",
@@ -30372,7 +30372,7 @@
     "shipToAddress": "九龍-長沙灣",
     "contactName": "Lai Sau Ling",
     "status": "",
-    "transportQty": ""
+    "transportQty": "8"
   },
   {
     "recordId": "reczz28qmcEXDaL0",
@@ -30408,7 +30408,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Winnie",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28qmcFR1xub",
@@ -30822,7 +30822,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Keith Ho ",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28qrNVxwbkO",
@@ -30839,6 +30839,168 @@
     "customerName": "ALS Technichem (HK) Pty Limited - Organic",
     "shipToAddress": "新界-葵涌",
     "contactName": "Alvin Wong",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZSgfnuN",
+    "docNumber": "HKLDN27010008",
+    "customerName": "Laboratory for Synthetic Chemistry and Chemical Biology Limited ",
+    "shipToAddress": "香港-港大",
+    "contactName": "Zhu Lihui",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRW4wz",
+    "docNumber": "HKLSI26121026",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRVzUM",
+    "docNumber": "HKLDN27010009",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRTmQD",
+    "docNumber": "HKLSI26121027",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRUaBs",
+    "docNumber": "HKLSI26121028",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRU9AO",
+    "docNumber": "HKLSI26121029",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRWC60",
+    "docNumber": "HKLSI26121030",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRVCtF",
+    "docNumber": "HKLSI26121031",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRVVRf",
+    "docNumber": "HKLSI26121032",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRUENw",
+    "docNumber": "HKLSI26121033",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRXNxv",
+    "docNumber": "HKLSI26121034",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRVSzt",
+    "docNumber": "HKLSI26121035",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRUTEN",
+    "docNumber": "HKLSI27010011",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRWJFM",
+    "docNumber": "HKLSI26121036",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRTvRX",
+    "docNumber": "HKLSI26121037",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRXYut",
+    "docNumber": "HKLSI26121038",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRWk2X",
+    "docNumber": "HKLSI26121039",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qsZTRXPKS",
+    "docNumber": "HKLDN27010007",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
