@@ -30530,25 +30530,25 @@
   {
     "recordId": "reczz28qpPoSdBRO",
     "docNumber": "HKLDN26121021",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Applied Science and Technology Research Institute Company Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "FAN Yong",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28qpPoSaUTS",
     "docNumber": "HKLSI26121010",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Applied Science and Technology Research Institute Company Limited",
+    "shipToAddress": "新界-科學園",
+    "contactName": "Naifu Shen",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28qpPoSca4h",
     "docNumber": "HKLDN26121066",
-    "customerName": "",
+    "customerName": "Department of Health - Government Chinese Medicines Testing Institute",
     "shipToAddress": "",
     "contactName": "",
     "status": "",
