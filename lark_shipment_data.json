@@ -30773,9 +30773,9 @@
   {
     "recordId": "reczz28qpbb0ONL0",
     "docNumber": "HKLSI26121008",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Government Laboratory - Chinese Medicines Section",
+    "shipToAddress": "九龍-將軍澳",
+    "contactName": "Lai Mei Kuen",
     "status": "",
     "transportQty": ""
   },
@@ -30812,6 +30812,24 @@
     "customerName": "Department of Health - Government Chinese Medicines Testing Institute",
     "shipToAddress": "九龍-將軍澳",
     "contactName": "NG Yuet-wa",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qrNVD603m",
+    "docNumber": "HKLSI26121021",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qrNVxwbkO",
+    "docNumber": "HKLSI26121023",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
