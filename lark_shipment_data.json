@@ -30373,5 +30373,86 @@
     "contactName": "Lai Sau Ling",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qmcEXDaL0",
+    "docNumber": "HKLDN26121085",
+    "customerName": "Labware Analytical Co., Ltd.",
+    "shipToAddress": "*",
+    "contactName": "*",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qmcFQvMpS",
+    "docNumber": "LTSG26120036",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qmcFQwdfD",
+    "docNumber": "LTSG26120037",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qmcFQvBdq",
+    "docNumber": "LTSG26120038",
+    "customerName": "Yee Lim office",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qmcFR1xub",
+    "docNumber": "HKLSI26120974",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qmcFR1tso",
+    "docNumber": "HKLSI26120975",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qmcFQziUo",
+    "docNumber": "HKLSI26120976",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qmcFR09BO",
+    "docNumber": "HKLSI26120977",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28qmcFR2opx",
+    "docNumber": "HKLSI26120339",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
