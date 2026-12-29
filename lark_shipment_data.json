@@ -29382,7 +29382,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Winnie",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28oQ3QIu2cG",
@@ -31109,6 +31109,33 @@
     "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
     "shipToAddress": "新界-大埔",
     "contactName": "Paul Lee",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rHJbHSUv7",
+    "docNumber": "HKLSI27010020",
+    "customerName": "API Lab Testing Limited",
+    "shipToAddress": "新界-荃灣",
+    "contactName": "Cyrus Lau",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rHJmyxoAP",
+    "docNumber": "HKLSI27010022",
+    "customerName": "Hong Kong Baptist University - Department of Chemistry",
+    "shipToAddress": "九龍-浸大",
+    "contactName": "Qi MIAO",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rHPde7QMe",
+    "docNumber": "HKLSI27010017",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
