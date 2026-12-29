@@ -31156,5 +31156,23 @@
     "contactName": "Ms Chan",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rHqVaMgCF",
+    "docNumber": "HKLSI27010023",
+    "customerName": "The Hong Kong Polytechnic University - Department of Life Science (LS)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rHqWQrcjC",
+    "docNumber": "HKLSI26121063",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
