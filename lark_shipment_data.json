@@ -31093,5 +31093,23 @@
     "contactName": "Cynthia Lee ",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rDwzrnxpS",
+    "docNumber": "HKLSI27010015",
+    "customerName": "Hanlun Information Limited",
+    "shipToAddress": "香港-香港仔",
+    "contactName": "Daniel Shiu",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rDx972Bov",
+    "docNumber": "HKLSI27010016",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
   }
 ]
