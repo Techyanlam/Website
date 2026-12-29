@@ -31174,5 +31174,14 @@
     "contactName": "Jason Yim",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rJ6GtMBGx",
+    "docNumber": "HKLSI27010027",
+    "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
   }
 ]
