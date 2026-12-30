@@ -31718,18 +31718,18 @@
   {
     "recordId": "reczz28rh1O8cOV8",
     "docNumber": "HKLSI27010084",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Chinese University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "新界-中大",
+    "contactName": "Mr. KY Kwong",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28rh1PIldSD",
     "docNumber": "HKLSI27010085",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The Hong Kong University of Science and Technology - Health, Safety and Environment Office",
+    "shipToAddress": "九龍-科大",
+    "contactName": "Cherry Lam",
     "status": "",
     "transportQty": ""
   },
