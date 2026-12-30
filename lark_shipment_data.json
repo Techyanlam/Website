@@ -31260,17 +31260,17 @@
     "recordId": "reczz28reBfK3WRo",
     "docNumber": "HKLSI27010032",
     "customerName": "Medipharma Limited",
-    "shipToAddress": "Unit 2404a, Tsuen Wan Industrial Centre, 220-248 Texaco Road, Tsuen Wan, N.T. hong kong",
-    "contactName": "",
+    "shipToAddress": "新界-荃灣",
+    "contactName": "Annie Lau",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28reBg65jbE",
     "docNumber": "HKLSI27010033",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Standards and Testing Centre - Food, Chemical and Pharmaceutical Service Division",
+    "shipToAddress": "新界-大埔",
+    "contactName": "Ricky Wong",
     "status": "",
     "transportQty": ""
   }
