@@ -30597,7 +30597,7 @@
     "shipToAddress": "香港-黃竹坑",
     "contactName": "Coey Ho",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28qpbM3KIlo",
@@ -31201,5 +31201,14 @@
     "contactName": "OS-Macau",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rZppfq1Si",
+    "docNumber": "HKLDN26120885",
+    "customerName": "Hong Kong Quantum AI Lab Limited",
+    "shipToAddress": "香港-港大",
+    "contactName": "Andy Hung",
+    "status": "",
+    "transportQty": "5"
   }
 ]
