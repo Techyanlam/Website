@@ -31683,7 +31683,7 @@
     "recordId": "reczz28rh1IwkKsd",
     "docNumber": "HKLSI27010078",
     "customerName": "HK Elements Limited",
-    "shipToAddress": "新界大圍成運路13-15號樓上集團中心6樓B室",
+    "shipToAddress": "新界-大圍",
     "contactName": "Wai Kit WK. Lee",
     "status": "",
     "transportQty": ""
@@ -31691,27 +31691,27 @@
   {
     "recordId": "reczz28rh1IwlWpC",
     "docNumber": "HKLSI27010080",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "ALS Technichem (HK) Pty Limited - Organic",
+    "shipToAddress": "新界-葵涌",
+    "contactName": "Peggy LEE",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28rh1IwiBr7",
     "docNumber": "HKLSI27010082",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "The University of Hong Kong - School of Biomedical Sciences",
+    "shipToAddress": "香港-港大",
+    "contactName": "Connie Wong",
     "status": "",
     "transportQty": ""
   },
   {
     "recordId": "reczz28rh1IwjrMO",
     "docNumber": "HKLSI27010083",
-    "customerName": "",
-    "shipToAddress": "",
-    "contactName": "",
+    "customerName": "Hong Kong Testing Co., Ltd",
+    "shipToAddress": "新界-粉嶺",
+    "contactName": "Mr. Kenneth Wong",
     "status": "",
     "transportQty": ""
   },
