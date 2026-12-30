@@ -31750,5 +31750,14 @@
     "contactName": "Mr. KY Kwong",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rhVSsUSZZ",
+    "docNumber": "HKLSI27010089",
+    "customerName": "The Hong Kong Polytechnic University - Department of PHYSICS & MATERIALS (PM)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
   }
 ]
