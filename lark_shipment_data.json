@@ -31210,5 +31210,14 @@
     "contactName": "Andy Hung",
     "status": "",
     "transportQty": "5"
+  },
+  {
+    "recordId": "reczz28rcZWbYvLi",
+    "docNumber": "HKLSI27010028",
+    "customerName": "Eurofins Food Testing Hong Kong Limited",
+    "shipToAddress": "新界-葵涌",
+    "contactName": "Tsz Ho",
+    "status": "",
+    "transportQty": ""
   }
 ]
