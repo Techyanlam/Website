@@ -31845,8 +31845,35 @@
     "recordId": "reczz28s2ncd0s5q",
     "docNumber": "HKLSI27010101",
     "customerName": "The University of Hong Kong – CPOS Proteomics & Metabolomics Core",
-    "shipToAddress": "6/F, The Hong Kong Jockey Club Building for Interdisciplinary Research, 5 Sassoon Road, Pokfulam, Hong Kong",
+    "shipToAddress": "香港-港大",
     "contactName": "Suki Chieh",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28s2vs80hHS",
+    "docNumber": "HKLSI27010099",
+    "customerName": "Hong Kong Jockey Club",
+    "shipToAddress": "新界-沙田",
+    "contactName": "Andrew Leung",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28s2w6IjkxU",
+    "docNumber": "HKLSI27010100",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28s2yHe2cak",
+    "docNumber": "",
+    "customerName": "",
+    "shipToAddress": "",
+    "contactName": "",
     "status": "",
     "transportQty": ""
   }
