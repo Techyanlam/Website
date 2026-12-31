@@ -31840,5 +31840,14 @@
     "contactName": "Mr Eric Sze",
     "status": "",
     "transportQty": ""
+  },
+  {
+    "recordId": "reczz28s2ncd0s5q",
+    "docNumber": "HKLSI27010101",
+    "customerName": "The University of Hong Kong – CPOS Proteomics & Metabolomics Core",
+    "shipToAddress": "6/F, The Hong Kong Jockey Club Building for Interdisciplinary Research, 5 Sassoon Road, Pokfulam, Hong Kong",
+    "contactName": "Suki Chieh",
+    "status": "",
+    "transportQty": ""
   }
 ]
