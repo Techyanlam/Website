@@ -29103,7 +29103,7 @@
     "shipToAddress": "香港-西灣河",
     "contactName": "David Kang",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28o7BxH4eyP",
@@ -30525,7 +30525,7 @@
     "shipToAddress": "九龍-將軍澳",
     "contactName": "Jason Cheng",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28qpPoSdBRO",
@@ -30633,7 +30633,7 @@
     "shipToAddress": "九龍-理大",
     "contactName": "Ken Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28qpbRnw4BC",
@@ -30642,7 +30642,7 @@
     "shipToAddress": "九龍-理大",
     "contactName": "Ken Chan ",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28qpbRnuv1n",
@@ -30741,7 +30741,7 @@
     "shipToAddress": "九龍-理大",
     "contactName": "Man Yu Yeung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28qpbb0OvX1",
@@ -30849,7 +30849,7 @@
     "shipToAddress": "香港-港大",
     "contactName": "Zhu Lihui",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28qsZTRW4wz",
@@ -30867,7 +30867,7 @@
     "shipToAddress": "香港-港大",
     "contactName": "Zhu Lihui",
     "status": "",
-    "transportQty": ""
+    "transportQty": "2"
   },
   {
     "recordId": "reczz28qsZTRTmQD",
@@ -31002,7 +31002,7 @@
     "shipToAddress": "香港-港大",
     "contactName": "Andy Hung",
     "status": "",
-    "transportQty": ""
+    "transportQty": "3"
   },
   {
     "recordId": "reczz28qtHqgag5a",
@@ -31164,7 +31164,7 @@
     "shipToAddress": "九龍-理大",
     "contactName": "Ken Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28rHqWQrcjC",
@@ -31182,7 +31182,7 @@
     "shipToAddress": "九龍-理大",
     "contactName": "Ken Chan",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28rJT65Pkpn",
@@ -31218,7 +31218,7 @@
     "shipToAddress": "新界-葵涌",
     "contactName": "Tsz Ho",
     "status": "",
-    "transportQty": ""
+    "transportQty": "7"
   },
   {
     "recordId": "reczz28re8DBp7un",
@@ -31227,7 +31227,7 @@
     "shipToAddress": "九龍-荔枝角",
     "contactName": "Mr Tiger Wong",
     "status": "",
-    "transportQty": ""
+    "transportQty": "6"
   },
   {
     "recordId": "reczz28reAzAbPoy",
@@ -31488,7 +31488,7 @@
     "shipToAddress": "新界-科學園",
     "contactName": "Amy Li Sze Man",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28rffCrVUCo",
@@ -31497,7 +31497,7 @@
     "shipToAddress": "香港-薄扶林",
     "contactName": "Joyce Lam",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28rgTkHgV1J",
@@ -31506,7 +31506,7 @@
     "shipToAddress": "九龍-理大",
     "contactName": "Inti HIE",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28rgdnh4BOS",
@@ -31515,7 +31515,7 @@
     "shipToAddress": "新界-荃灣",
     "contactName": "Kamy Chan (陳小姐) - 3192 1235",
     "status": "",
-    "transportQty": ""
+    "transportQty": "1"
   },
   {
     "recordId": "reczz28rge90e23Z",
@@ -31755,6 +31755,24 @@
     "recordId": "reczz28rhVSsUSZZ",
     "docNumber": "HKLSI27010089",
     "customerName": "The Hong Kong Polytechnic University - Department of PHYSICS & MATERIALS (PM)",
+    "shipToAddress": "九龍-理大",
+    "contactName": "Ken Chan",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rzsryryMA",
+    "docNumber": "HKLSI27010090",
+    "customerName": "The University of Hong Kong - Department of Chemistry",
+    "shipToAddress": "香港-港大",
+    "contactName": "Ying Huang (CYMC609)",
+    "status": "",
+    "transportQty": ""
+  },
+  {
+    "recordId": "reczz28rzssoqZ9f",
+    "docNumber": "HKLSI27010091",
+    "customerName": "The Hong Kong Polytechnic University - Department of Chemistry (CH)",
     "shipToAddress": "九龍-理大",
     "contactName": "Ken Chan",
     "status": "",
